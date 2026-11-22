@@ -428,7 +428,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="cta-card">
         <div>
           <h3>ההודעה הבאה יכולה להיות שלכם</h3>
-          <p>כתבו לי באיזו כיתה התלמיד, כמה יחידות ומה מטריד אתכם. אחזור אליכם ונבנה יחד תוכנית.</p>
+          <p>כתבו לי באיזו כיתה התלמיד, כמה יחידות או באיזו הקבצה הוא לומד, ומה מטריד אתכם. אחזור אליכם ונבנה יחד תוכנית.</p>
         </div>
         <a class="btn btn-white" data-wa href="https://wa.me/972558830308" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>שלחו הודעה בוואטסאפ</a>
       </div>
@@ -502,7 +502,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
       <div class="cta-card groups">
         <div>
           <h3>קבוצות קטנות לפי שכבה</h3>
-          <p>אני פותח קבוצות של עד 5 תלמידים, לפי כיתה ומספר יחידות. השאירו פרטים בוואטסאפ, ואעדכן אתכם כשהקבוצה שלכם נפתחת.</p>
+          <p>אני פותח קבוצות של עד 5 תלמידים, לפי כיתה ולפי מספר יחידות או הקבצה. השאירו פרטים בוואטסאפ, ואעדכן אתכם כשהקבוצה שלכם נפתחת.</p>
         </div>
         <a class="btn btn-white" id="waitlist" href="https://wa.me/972558830308" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>להצטרף לרשימה לקבוצה</a>
       </div>
@@ -529,7 +529,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
     <div class="wrap">
       <h2>איך מתחילים</h2>
       <ol class="steps">
-        <li><h3>שולחים הודעה בוואטסאפ</h3><p>כתבו באיזו כיתה התלמיד, כמה יחידות, ומה מטריד אתכם.</p></li>
+        <li><h3>שולחים הודעה בוואטסאפ</h3><p>כתבו באיזו כיתה התלמיד, כמה יחידות או באיזו הקבצה, ומה מטריד אתכם.</p></li>
         <li><h3>שיחה קצרה ומבחן אבחון</h3><p>מכירים, בודקים איפה התלמיד עומד, ומחליטים יחד על מסלול.</p></li>
         <li><h3>תוכנית ומקום קבוע במערכת</h3><p>קובעים יום ושעה קבועים ומתחילים לעבוד לפי התוכנית האישית.</p></li>
       </ol>
@@ -631,7 +631,7 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   }
 
   const wl = document.getElementById('waitlist');
-  if (wl) wl.href = 'https://wa.me/972558830308?text=' + encodeURIComponent('היי רועי, אשמח להצטרף לרשימה לקבוצה קטנה.\nכיתה: \nמספר יחידות: ');
+  if (wl) wl.href = 'https://wa.me/972558830308?text=' + encodeURIComponent('היי רועי, אשמח להצטרף לרשימה לקבוצה קטנה.\nכיתה: \nמספר יחידות או הקבצה: ');
   const al = document.getElementById('a11ylink');
   if (al) al.addEventListener('click', () => { document.getElementById('accessibility').open = true; });
 
