@@ -17,9 +17,9 @@
    COLOUR and TYPE: notebook-cover blue, white ruled paper, red-pen accent. Secular One, Assistant, Caveat for handwritten English.
    LAYOUT: full-width bands; every proof block ends with a WhatsApp call to action; sticky WhatsApp bar on phones. */
 :root{color-scheme:light dark;
-  --bg:light-dark(#ffffff,#0c1330);--ink:light-dark(#141a3a,#e8ecfb);--soft:light-dark(#4a5275,#aab3d6);
+  --bg:light-dark(#f8f6f0,#0c1330);--ink:light-dark(#141a3a,#e8ecfb);--soft:light-dark(#4a5275,#aab3d6);
   --blue:#2340c4;--blue2:light-dark(#1a2f94,#8ea2ff);--pale:light-dark(#edf2ff,#141d45);
-  --rule:light-dark(#d5e0fb,#253163);--red:#e0342a;--paper:#ffffff;--paperink:#141a3a}
+  --rule:light-dark(#d5e0fb,#253163);--red:#e0342a;--paper:#ffffff;--card:light-dark(#ffffff,#121a3d);--paperink:#141a3a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -229,6 +229,15 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 @media(max-width:1000px){.bg-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(max-width:640px){.bg-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.fin b{font-size:44px}.bg-card{padding:14px}}
 @media(prefers-reduced-motion:reduce){.meter i{transition:none}.bg-grid.wait .meter i{transform:none}}
+
+/* floating letters and grammar in the background */
+.bgfx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
+main,footer,.a11y{position:relative;z-index:1}
+.bgfx span{position:absolute;bottom:-12vh;left:var(--x);font:700 var(--s)/1 Caveat,cursive;color:var(--c);opacity:.11;white-space:nowrap;direction:ltr;animation:drift var(--d) linear var(--dl) infinite;will-change:transform}
+.bgfx span.b{font-family:"Secular One",sans-serif;opacity:.07}
+@keyframes drift{0%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-62vh) translateX(var(--w)) rotate(0deg)}100%{transform:translateY(-125vh) rotate(calc(var(--r) * -1))}}
+.quiz,.meet,.topics li{background:var(--card)}
+@media(prefers-reduced-motion:reduce){.bgfx span{animation:none;bottom:auto;top:var(--y)}}
 /* carousels */
 .car{position:relative;margin-top:26px}
 .track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;padding:8px 4px 22px;scrollbar-width:none}
@@ -279,6 +288,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
   <symbol id="chat" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M4 19.5l1.3-3.8A8 8 0 1 1 8.4 19z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" d="M9 10.5h6M9 13.5h4"/></symbol>
   <symbol id="check" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10" fill="none" stroke="currentColor" stroke-width="2"/><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M7.5 12.5l3 3 6-6.5"/></symbol>
 </svg>
+
+<div class="bgfx" aria-hidden="true"><span class="b" style="--x:1.3%;--y:73%;--s:28px;--d:44s;--dl:-41s;--r:-14deg;--w:-30px;--c:var(--blue2)">A</span><span style="--x:4.1%;--y:16%;--s:42px;--d:33s;--dl:-32s;--r:-9deg;--w:-30px;--c:var(--blue2)">b</span><span class="b" style="--x:9.1%;--y:12%;--s:24px;--d:39s;--dl:-5s;--r:9deg;--w:30px;--c:var(--red)">c</span><span style="--x:14.4%;--y:11%;--s:24px;--d:39s;--dl:-37s;--r:-14deg;--w:30px;--c:var(--blue2)">Aa</span><span class="b" style="--x:18.7%;--y:23%;--s:24px;--d:49s;--dl:-8s;--r:-5deg;--w:30px;--c:var(--blue2)">Bb</span><span style="--x:20.6%;--y:18%;--s:42px;--d:41s;--dl:-35s;--r:14deg;--w:-18px;--c:var(--blue2)">Cc</span><span style="--x:24.5%;--y:77%;--s:30px;--d:38s;--dl:-23s;--r:-14deg;--w:-30px;--c:var(--blue2)">a / an</span><span style="--x:26.1%;--y:45%;--s:28px;--d:47s;--dl:-43s;--r:9deg;--w:30px;--c:var(--red)">is</span><span style="--x:31.4%;--y:36%;--s:36px;--d:43s;--dl:-19s;--r:-9deg;--w:-18px;--c:var(--blue2)">are</span><span style="--x:33.6%;--y:41%;--s:32px;--d:48s;--dl:-31s;--r:-5deg;--w:30px;--c:var(--blue2)">+s</span><span style="--x:39.4%;--y:48%;--s:24px;--d:35s;--dl:-32s;--r:5deg;--w:-18px;--c:var(--blue2)">-ed</span><span style="--x:41.2%;--y:76%;--s:36px;--d:45s;--dl:-2s;--r:14deg;--w:-30px;--c:var(--blue2)">the</span><span class="b" style="--x:46.6%;--y:79%;--s:32px;--d:42s;--dl:-22s;--r:9deg;--w:30px;--c:var(--red)">?</span><span style="--x:51.2%;--y:90%;--s:22px;--d:58s;--dl:-5s;--r:-5deg;--w:30px;--c:var(--blue2)">I am</span><span style="--x:52.0%;--y:41%;--s:30px;--d:54s;--dl:-19s;--r:14deg;--w:30px;--c:var(--blue2)">go → went</span><span style="--x:58.3%;--y:26%;--s:30px;--d:43s;--dl:-1s;--r:5deg;--w:18px;--c:var(--blue2)">he she it</span><span style="--x:61.5%;--y:36%;--s:26px;--d:33s;--dl:-13s;--r:-5deg;--w:-18px;--c:var(--blue2)">was / were</span><span style="--x:64.4%;--y:75%;--s:26px;--d:34s;--dl:-10s;--r:5deg;--w:30px;--c:var(--red)">will</span><span style="--x:67.6%;--y:58%;--s:28px;--d:58s;--dl:-27s;--r:9deg;--w:18px;--c:var(--blue2)">can</span><span style="--x:74.1%;--y:27%;--s:48px;--d:44s;--dl:-14s;--r:-9deg;--w:-30px;--c:var(--blue2)">!</span><span style="--x:74.5%;--y:38%;--s:30px;--d:39s;--dl:0s;--r:5deg;--w:-18px;--c:var(--blue2)">have / has</span><span style="--x:78.7%;--y:21%;--s:22px;--d:45s;--dl:-34s;--r:-5deg;--w:18px;--c:var(--blue2)">-ing</span><span style="--x:84.0%;--y:63%;--s:30px;--d:51s;--dl:-41s;--r:14deg;--w:-30px;--c:var(--red)">do / does</span><span style="--x:88.5%;--y:56%;--s:48px;--d:57s;--dl:-35s;--r:5deg;--w:30px;--c:var(--blue2)">ABC</span><span style="--x:90.2%;--y:13%;--s:26px;--d:52s;--dl:-25s;--r:-14deg;--w:-18px;--c:var(--blue2)">plays</span><span style="--x:96.2%;--y:18%;--s:26px;--d:37s;--dl:-7s;--r:-5deg;--w:-30px;--c:var(--blue2)">Wh-?</span></div>
 
 <header>
   <div class="bar">
