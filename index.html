@@ -18,8 +18,8 @@
    LAYOUT: full-width bands; every proof block ends with a WhatsApp call to action; sticky WhatsApp bar on phones. */
 :root{color-scheme:light dark;
   --bg:light-dark(#f8f6f0,#0c1330);--ink:light-dark(#141a3a,#e8ecfb);--soft:light-dark(#4a5275,#aab3d6);
-  --blue:#2340c4;--blue2:light-dark(#1a2f94,#8ea2ff);--pale:light-dark(#edf2ff,#141d45);
-  --rule:light-dark(#d5e0fb,#253163);--red:#e0342a;--paper:#ffffff;--card:light-dark(#ffffff,#121a3d);--paperink:#141a3a}
+  --blue:#2340c4;--blue2:light-dark(#1a2f94,#8ea2ff);--pale:light-dark(#f1eee6,#141d45);
+  --rule:light-dark(#e2ddd0,#253163);--red:#e0342a;--paper:#ffffff;--card:light-dark(#ffffff,#121a3d);--paperink:#141a3a}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:76px}
@@ -30,7 +30,7 @@ p{margin:0 0 1em;max-width:62ch}
 a{color:var(--blue2)}
 .wrap{max-width:1180px;margin-inline:auto}
 .band{padding:clamp(48px,6vw,92px) max(5vw,18px)}
-.lined{background:var(--pale) repeating-linear-gradient(to bottom,transparent 0 33px,var(--rule) 33px 34px)}
+.lined{background:color-mix(in srgb,var(--pale) 82%,transparent) repeating-linear-gradient(to bottom,transparent 0 33px,var(--rule) 33px 34px)}
 .lead{font-size:19px;color:var(--soft)}
 .small{font-size:15px;color:var(--soft);margin-top:14px}
 .hand{font-family:Caveat,cursive;font-weight:700;direction:ltr;unicode-bidi:isolate}
@@ -585,7 +585,7 @@ main,footer,.a11y{position:relative;z-index:1}
       <details><summary>איך עובד שיעור אונליין?</summary><p>נכנסים לקישור של Google Meet מהבית. התלמיד רואה את החומר על המסך, שואל, פותר ומקבל הסבר, כמו בשיעור פנים אל פנים.</p></details>
       <details><summary>מה צריך בשביל שיעור?</summary><p>מחשב או טאבלט וחיבור לאינטרנט. את הקישור לשיעור ואת החומרים אני שולח.</p></details>
       <details><summary>כמה זמן נמשך שיעור?</summary><p>50 דקות, ביום ובשעה קבועים בכל שבוע.</p></details>
-      <details><summary>מתי אפשר ללמוד?</summary><p>שיעורים בימים א׳–ה׳ בין 12:00 ל-20:30.</p></details>
+      <details><summary>מתי אפשר ללמוד?</summary><p>בוחרים יחד יום ושעה קבועים שמתאימים לכם, ושומרים עליהם כל שבוע.</p></details>
       <details><summary>לומדים רק לבגרות?</summary><p>לא. מכינים למבחנים ולבגרות, אבל בכל שיעור משלבים גם אנגלית מדוברת, כדי שהתלמיד ירגיש בטוח להשתמש באנגלית גם מחוץ לכיתה.</p></details>
       <details><summary>הילד כבר מסתדר באנגלית בכיתה. זה מתאים גם לו?</summary><p>כן. אני מלמד גם תלמידים חזקים שרוצים לשפר את האנגלית שלהם באמת: לדבר שוטף, להתכונן לראיון באנגלית לקראת מחנה קיץ בארצות הברית, ולהסתדר בחו״ל.</p></details>
       <details><summary>אפשר להצטרף באמצע השנה?</summary><p>כן. מתחילים במבחן אבחון, ובונים תוכנית לפי מה שחסר עכשיו ולפי המבחנים שמתקרבים.</p></details>
@@ -605,7 +605,7 @@ main,footer,.a11y{position:relative;z-index:1}
 <footer>
   <div class="wrap">
     <span>RoEnglish - English with Roi</span>
-    <span>שיעורי אנגלית אונליין, ימים א׳–ה׳, 12:00–20:30</span>
+    <span>שיעורי אנגלית אונליין מכל הארץ</span>
     <a href="#accessibility" id="a11ylink">הצהרת נגישות</a>
   </div>
 </footer>
