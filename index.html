@@ -238,6 +238,24 @@ main,footer,.a11y{position:relative;z-index:1}
 @keyframes drift{0%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-62vh) translateX(var(--w)) rotate(0deg)}100%{transform:translateY(-125vh) rotate(calc(var(--r) * -1))}}
 .quiz,.meet,.topics li{background:var(--card)}
 @media(prefers-reduced-motion:reduce){.bgfx span{animation:none;bottom:auto;top:var(--y)}}
+
+/* advantages */
+.advs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:28px}
+.adv{background:var(--card);border:1px solid var(--rule);border-radius:16px;padding:24px 24px 20px;box-shadow:0 14px 30px -26px rgba(20,26,58,.5);transition:transform .3s cubic-bezier(.2,.7,.2,1),box-shadow .3s}
+.adv:hover{transform:translateY(-4px);box-shadow:0 22px 40px -26px rgba(20,26,58,.55)}
+.adv .box{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;border:2.5px solid var(--blue);background:var(--pale);margin-bottom:16px}
+.adv .box svg{width:28px;height:28px}
+.adv .box path{fill:none;stroke:var(--red);stroke-width:3.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:24;stroke-dashoffset:0}
+.advs.rv .box path{stroke-dashoffset:24}
+.advs.rv.in .box path{animation:tickdraw .5s ease-out forwards}
+.advs.rv.in .adv:nth-child(2) path{animation-delay:.15s}.advs.rv.in .adv:nth-child(3) path{animation-delay:.3s}
+.advs.rv.in .adv:nth-child(4) path{animation-delay:.45s}.advs.rv.in .adv:nth-child(5) path{animation-delay:.6s}.advs.rv.in .adv:nth-child(6) path{animation-delay:.75s}
+@keyframes tickdraw{to{stroke-dashoffset:0}}
+.adv h3{font-size:22px}
+.adv p{margin:0;color:var(--soft)}
+@media(max-width:900px){.advs{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.advs{grid-template-columns:minmax(0,1fr)}}
+@media(prefers-reduced-motion:reduce){.advs.rv .box path{stroke-dashoffset:0;animation:none}.adv{transition:none}}
 /* carousels */
 .car{position:relative;margin-top:26px}
 .track{display:flex;gap:18px;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;overscroll-behavior-x:contain;padding:8px 4px 22px;scrollbar-width:none}
@@ -378,7 +396,15 @@ main,footer,.a11y{position:relative;z-index:1}
     </div>
   </section>
 
-  <section class="band lined" id="concerns">
+  <section class="band lined" id="why">
+    <div class="wrap">
+      <h2>למה ללמוד איתי</h2>
+      <p class="lead">שיעורים פרטיים וקבוצות קטנות, עם תוכנית אישית ומורה אחד שמכיר את התלמיד לעומק.</p>
+      <div class="advs"><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>תוכנית לימודים אישית</h3><p>מתחילים במבחן אבחון, ובונים תוכנית לפי הפערים והמטרות של התלמיד: מבחנים, בגרות, דיבור או ראיון באנגלית.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>פרטי, זוג או קבוצה קטנה</h3><p>שיעור אחד על אחד, בזוג, או בקבוצה של עד 5 תלמידים. כל תלמיד מקבל תשומת לב, בלי כיתה עמוסה.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>אנגלית מדוברת בכל שיעור</h3><p>לא רק דקדוק וחומר למבחן. מדברים באנגלית בכל שיעור, כדי שהתלמיד ירגיש בטוח לדבר בכל מצב.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>מכל מקום בארץ</h3><p>שיעורים חיים אונליין ב-Google Meet. כל מה שצריך זה מחשב או טאבלט וחיבור לאינטרנט.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>ליווי גם בין השיעורים</h3><p>שאלות בוואטסאפ כשנתקעים בשיעורי בית, ודוח חודשי להורים על מה השתפר ועל מה עובדים.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>ניסיון של יותר מ-7 שנים</h3><p>מלמד באופן פרטני מאז 2018. מאות תלמידים בכל הרמות, ועשרות שסיימו 5 יחידות בהצלחה רבה.</p></div></div>
+    </div>
+  </section>
+
+  <section class="band" id="concerns">
     <div class="wrap">
       <h2>נשמע מוכר?</h2>
       <ul class="concerns">
@@ -392,7 +418,7 @@ main,footer,.a11y{position:relative;z-index:1}
     </div>
   </section>
 
-  <section class="band" id="method">
+  <section class="band lined" id="method">
     <div class="wrap">
       <h2>השיטה: קודם מבינים, אחר כך מתרגלים</h2>
       <p class="lead">אני רועי, ואני מלמד אנגלית באופן פרטני מאז 2018. לימדתי מאות תלמידים בכל הגילאים והרמות, והבאתי אותם להצלחה. אני מלמד כל נושא מהבסיס, בשפה שהתלמיד מבין, עד שהוא יודע לפתור לבד.</p>
@@ -410,7 +436,7 @@ main,footer,.a11y{position:relative;z-index:1}
     </div>
   </section>
 
-  <section class="band lined" id="spoken">
+  <section class="band" id="spoken">
     <div class="wrap two spoken">
       <div>
         <h2>מעבר לחומר של בית הספר</h2>
@@ -433,7 +459,7 @@ main,footer,.a11y{position:relative;z-index:1}
     </div>
   </section>
 
-  <section class="band" id="sample">
+  <section class="band lined" id="sample">
     <div class="wrap">
       <h2>טעימה מהחומרים</h2>
       <div class="car"><div class="track" tabindex="0" aria-label="עמודים מחומרי הלימוד, אפשר לדפדף"><figure class="slide lslide"><button class="shot" type="button"><img src="img2/lesson1.jpg" width="909" height="1287" loading="lazy" alt="שיעור 61 · מודול E: מבנה הבחינה והשיטה"></button><figcaption><b>שיעור 61 · מודול E</b>מבנה הבחינה והשיטה</figcaption></figure><figure class="slide lslide"><button class="shot" type="button"><img src="img2/lesson2.jpg" width="909" height="1287" loading="lazy" alt="שיעור 61 · מודול E: טקסט מקורי ו"ככה אני פותר""></button><figcaption><b>שיעור 61 · מודול E</b>טקסט מקורי ו"ככה אני פותר"</figcaption></figure><figure class="slide lslide"><button class="shot" type="button"><img src="img2/lesson3.jpg" width="909" height="1287" loading="lazy" alt="שיעור 61 · מודול E: תרגול לכל סוג שאלה"></button><figcaption><b>שיעור 61 · מודול E</b>תרגול לכל סוג שאלה</figcaption></figure><figure class="slide lslide"><button class="shot" type="button"><img src="img2/lesson5.jpg" width="909" height="1287" loading="lazy" alt="שיעור 56 · משפטי תנאי: ארבעת התנאים בטבלה אחת"></button><figcaption><b>שיעור 56 · משפטי תנאי</b>ארבעת התנאים בטבלה אחת</figcaption></figure><figure class="slide lslide"><button class="shot" type="button"><img src="img2/lesson6.jpg" width="909" height="1287" loading="lazy" alt="שיעור 56 · משפטי תנאי: תרגול בשלוש רמות: קל, בינוני, קשה"></button><figcaption><b>שיעור 56 · משפטי תנאי</b>תרגול בשלוש רמות: קל, בינוני, קשה</figcaption></figure></div><div class="car-nav"><button class="arrow prev" type="button" aria-label="הקודם"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="prog"><i></i></div><button class="arrow next" type="button" aria-label="הבא"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
@@ -447,7 +473,7 @@ main,footer,.a11y{position:relative;z-index:1}
 
 
 
-  <section class="band lined" id="online">
+  <section class="band" id="online">
     <div class="wrap two">
       <div>
         <h2>איך זה עובד אונליין</h2>
@@ -476,7 +502,7 @@ main,footer,.a11y{position:relative;z-index:1}
     </div>
   </section>
 
-  <section class="band" id="match">
+  <section class="band lined" id="match">
     <div class="wrap">
       <div class="quiz" id="quiz">
         <div class="q-head">
@@ -509,7 +535,7 @@ main,footer,.a11y{position:relative;z-index:1}
     </div>
   </section>
 
-  <section class="band" id="groups">
+  <section class="band lined" id="groups">
     <div class="wrap">
       <div class="cta-card groups">
         <div>
@@ -521,7 +547,7 @@ main,footer,.a11y{position:relative;z-index:1}
     </div>
   </section>
 
-  <section class="band lined" id="native">
+  <section class="band" id="native">
     <div class="wrap two">
       <div>
         <h2>נולדו בחו״ל, או שאנגלית היא שפת האם?</h2>
@@ -537,7 +563,7 @@ main,footer,.a11y{position:relative;z-index:1}
     </div>
   </section>
 
-  <section class="band" id="start">
+  <section class="band lined" id="start">
     <div class="wrap">
       <h2>איך מתחילים</h2>
       <ol class="steps">
@@ -552,7 +578,7 @@ main,footer,.a11y{position:relative;z-index:1}
     </div>
   </section>
 
-  <section class="band lined" id="faq">
+  <section class="band" id="faq">
     <div class="wrap"><div class="faq">
       <h2>שאלות שהורים שואלים</h2>
       <details><summary>אתם מבטיחים ציון?</summary><p>לא, ואני לא חושב שמורה רציני צריך להבטיח ציון. מה שאני כן מתחייב אליו: תלמיד שעובד איתי ברצינות יגיע לבגרות מוכן, כולל מי שמכוון לחמש יחידות.</p></details>
