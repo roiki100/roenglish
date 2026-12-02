@@ -4,13 +4,20 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>RoEnglish – שיעורי אנגלית אונליין</title>
-<meta name="description" content="שיעורי אנגלית אונליין לכיתות ז׳–י״ב מכל הארץ, עם מורה פרטי שמלמד כבר יותר מ-7 שנים: הסבר בעברית, הכנה לבגרות ולחמש יחידות, ואנגלית מדוברת לחיי היום־יום.">
+<meta name="description" content="שיעורי אנגלית אונליין לכיתות ז׳–י״ב מכל הארץ, עם מורה פרטי שמלמד מאז 2018: הסבר בעברית, הכנה לבגרות ולחמש יחידות, ואנגלית מדוברת לחיי היום־יום.">
 <meta property="og:title" content="RoEnglish – שיעורי אנגלית אונליין עם רועי">
-<meta property="og:description" content="אנגלית בביטחון, בכיתה ובחיים. שיעורים אונליין לכיתות ז׳–י״ב, עד 5 יחידות.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;600;700&family=Caveat:wght@600;700&family=Secular+One&display=swap" rel="stylesheet">
+<meta property="og:description" content="אנגלית בביטחון, בכיתה ובחיים. שיעורים אונליין לכיתות ז׳–י״ב, כולל הכנה ל-5 יחידות.">
+<link rel="preload" href="fonts/secular-one-hebrew-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
+@font-face{font-family:"Secular One";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/secular-one-hebrew-400-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Secular One";font-style:normal;font-weight:400;font-display:swap;src:url(fonts/secular-one-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Assistant;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/assistant-hebrew-400-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Assistant;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/assistant-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Assistant;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/assistant-hebrew-600-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Assistant;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/assistant-latin-600-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Assistant;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/assistant-hebrew-700-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Assistant;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/assistant-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+@font-face{font-family:Caveat;font-style:normal;font-weight:600 700;font-display:swap;src:url(fonts/caveat-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
 /* VOICE: a calm private tutor talking to worried parents; plain Hebrew, proof before promises.
    IDEA: the school exercise book: ruled paper, red-pen corrections, a notebook that opens.
    PICTURE: the opening notebook in the hero; real screenshots of parents' messages and grades as the proof.
@@ -19,10 +26,10 @@
 :root{color-scheme:light;
   --bg:light-dark(#fbf8f1,#fbf8f1);--ink:light-dark(#141a3a,#e8ecfb);--soft:light-dark(#4a5275,#aab3d6);
   --blue:#2340c4;--blue2:light-dark(#1a2f94,#8ea2ff);--pale:light-dark(#f4efe3,#f4efe3);
-  --rule:light-dark(#e6dfcf,#e6dfcf);--red:#e0342a;--paper:#ffffff;--card:light-dark(#fffdf9,#fffdf9);--paperink:#141a3a}
+  --rule:light-dark(#e6dfcf,#e6dfcf);--red:#d42d23;--paper:#ffffff;--card:light-dark(#fffdf9,#fffdf9);--paperink:#141a3a}
 :root[data-theme]{color-scheme:light}
 *{box-sizing:border-box;min-width:0}
-html{scroll-behavior:smooth;scroll-padding-top:76px}
+html{scroll-behavior:smooth;scroll-padding-top:76px;scroll-padding-bottom:96px}
 body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.65 Assistant,"Segoe UI",Arial,sans-serif;overflow-x:clip}
 h1,h2,h3{font-family:"Secular One",Assistant,sans-serif;font-weight:400;line-height:1.12;text-wrap:balance;margin:0 0 .5em}
 h1{font-size:clamp(36px,5.2vw,54px)}h2{font-size:clamp(28px,3.6vw,40px)}h3{font-size:21px;margin-bottom:.3em}
@@ -82,7 +89,7 @@ nav a:hover{background:var(--pale)}
 .front .s{font:700 4.2cqw/1 Caveat,cursive;opacity:.9;direction:ltr}
 .front .label{margin-top:3cqw;background:#fff;color:var(--paperink);padding:1.2cqw 3cqw;border-radius:3px;font:600 max(13px,2.4cqw)/1.2 Assistant,sans-serif}
 .back{transform:rotateY(180deg);border-radius:0 6px 6px 0;background:#f4f7ff;color:var(--paperink);padding:4cqw 4.4cqw;box-shadow:inset 18px 0 22px -16px rgba(20,26,58,.3),0 22px 40px -18px rgba(20,26,58,.45)}
-.back h4{margin:0 0 2.4cqw;font:400 max(15px,3.6cqw)/1.1 "Secular One",sans-serif}
+.back .bh{margin:0 0 2.4cqw;font:400 max(15px,3.6cqw)/1.1 "Secular One",sans-serif}
 .back ol{list-style:none;margin:0;padding:0;counter-reset:c}
 .back li{counter-increment:c;border-bottom:1px dashed #b9c6ee}
 .back a{display:flex;justify-content:space-between;gap:6px;padding:1.2cqw 0;color:var(--paperink);text-decoration:none;font:600 max(13px,2.6cqw)/1.25 Assistant,sans-serif}
@@ -91,11 +98,13 @@ nav a:hover{background:var(--pale)}
 .open .spread{transform:translateX(0)}.open .cover{transform:rotateY(180deg)}
 
 /* reviews */
-.star{margin:28px 0 30px;padding:clamp(24px,4vw,44px);border-radius:18px;background:var(--blue);color:#fff;position:relative}
-.star::before{content:"\201D";position:absolute;top:-6px;inset-inline-start:22px;font:400 120px/1 "Secular One",serif;color:rgba(255,255,255,.22)}
-.star blockquote{margin:0;font:400 clamp(21px,2.6vw,30px)/1.45 "Secular One",Assistant,sans-serif;max-width:42ch;position:relative}
-.star figcaption{margin-top:18px;font-weight:700;font-size:18px}
-.star figcaption span{font-weight:400;opacity:.8;margin-inline-start:10px;font-size:15px}
+.star{margin:28px 0 30px;padding:clamp(24px,4vw,44px);padding-inline-start:clamp(40px,6vw,72px);border-radius:12px;background:var(--paper) repeating-linear-gradient(to bottom,transparent 0 43px,#cfdcf9 43px 44px);color:var(--paperink);position:relative;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:24px clamp(24px,4vw,48px);align-items:center;box-shadow:0 22px 44px -30px rgba(20,26,58,.55)}
+.star::before{content:"";position:absolute;top:0;bottom:0;inset-inline-start:clamp(22px,3.4vw,44px);width:2px;background:#ef8b84}
+.star blockquote{margin:0;font:400 clamp(20px,2.4vw,27px)/44px "Secular One",Assistant,sans-serif;max-width:40ch}
+.star figcaption{margin-top:14px;font-weight:700;font-size:18px;line-height:30px}
+.star figcaption span{font-weight:400;color:var(--soft);margin-inline-start:10px;font-size:15px}
+.star .shot{margin:0;background:#fff}
+@media(max-width:900px){.star{grid-template-columns:minmax(0,1fr)}}
 .wall{columns:3 260px;column-gap:18px}
 .shot{display:block;width:100%;padding:0;border:1px solid var(--rule);border-radius:12px;overflow:hidden;background:#fff;cursor:zoom-in;margin:0 0 18px;break-inside:avoid;box-shadow:0 10px 24px -18px rgba(20,26,58,.45)}
 .shot img{display:block;width:100%;height:auto}
@@ -109,7 +118,10 @@ nav a:hover{background:var(--pale)}
 .concerns{list-style:none;margin:8px 0 0;padding:0;max-width:760px}
 .concerns li{font-size:clamp(19px,2.2vw,23px);line-height:34px;padding:0 0 34px;position:relative;padding-inline-start:44px}
 .concerns li::before{content:"";position:absolute;inset-inline-start:4px;top:5px;width:22px;height:22px;border:2px solid var(--red);border-radius:4px}
-.aside{font:700 26px/1.2 Caveat,cursive;color:var(--red);margin:0}
+.aside{font:400 21px/1.4 "Secular One",sans-serif;color:var(--red);margin:0 0 18px}
+#concerns .cgrid{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:28px clamp(28px,5vw,64px);align-items:center}
+.pin{background:var(--paper);border-radius:10px;padding:26px 26px 24px;border-inline-start:3px solid #ef8b84;box-shadow:0 18px 40px -24px rgba(20,26,58,.5);transform:rotate(-1.2deg)}
+@media(max-width:900px){#concerns .cgrid{grid-template-columns:minmax(0,1fr)}.pin{transform:none}}
 .principles{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 56px;margin-top:28px}
 .principles div{padding:24px 0;border-top:1px solid var(--rule)}
 .principles p{color:var(--soft);margin:0}
@@ -165,10 +177,9 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 .float svg{width:28px;height:28px}
 .sticky{display:none}
 .lb{position:fixed;inset:0;z-index:50;background:rgba(8,12,30,.88);display:none;place-items:center;padding:16px}
-.lb.on{display:grid}
-.lb img{max-width:min(920px,100%);max-height:calc(100vh - 90px);border-radius:10px;background:#fff}
+.lb.on{display:grid}.lb[hidden]{display:none}
+.lb img{max-width:min(920px,100%);max-height:calc(100dvh - 90px);border-radius:10px;background:#fff}
 .lb button{position:absolute;top:14px;left:14px;width:48px;height:48px;border-radius:50%;border:0;background:#fff;color:#141a3a;font:700 26px/1 Assistant,sans-serif;cursor:pointer}
-
 
 /* spoken */
 .talk{display:flex;flex-direction:column;gap:12px;padding:26px;border-radius:18px;background:var(--pale);align-self:center}
@@ -233,8 +244,8 @@ footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
 /* floating letters and grammar in the background */
 .bgfx{position:fixed;inset:0;pointer-events:none;z-index:0;overflow:hidden}
 main,footer,.a11y{position:relative;z-index:1}
-.bgfx span{position:absolute;bottom:-12vh;left:var(--x);font:700 var(--s)/1 Caveat,cursive;color:var(--c);opacity:.11;white-space:nowrap;direction:ltr;animation:drift var(--d) linear var(--dl) infinite;will-change:transform}
-.bgfx span.b{font-family:"Secular One",sans-serif;opacity:.07}
+.bgfx span{position:absolute;bottom:-12vh;left:var(--x);font:700 var(--s)/1 Caveat,cursive;color:var(--c);opacity:.07;white-space:nowrap;direction:ltr;animation:drift var(--d) linear var(--dl) infinite}
+.bgfx span.b{font-family:"Secular One",sans-serif;opacity:.05}
 @keyframes drift{0%{transform:translateY(0) rotate(var(--r))}50%{transform:translateY(-62vh) translateX(var(--w)) rotate(0deg)}100%{transform:translateY(-125vh) rotate(calc(var(--r) * -1))}}
 .quiz,.meet,.topics li{background:var(--card)}
 @media(prefers-reduced-motion:reduce){.bgfx span{animation:none;bottom:auto;top:var(--y)}}
@@ -257,6 +268,13 @@ main,footer,.a11y{position:relative;z-index:1}
 @media(max-width:600px){.advs{grid-template-columns:minmax(0,1fr)}}
 @media(prefers-reduced-motion:reduce){.advs.rv .box path{stroke-dashoffset:0;animation:none}.adv{transition:none}}
 #online h3{margin-top:26px}
+#online .two{align-items:center}
+.meet .wl{margin:18px 0 0;padding-top:16px;border-top:1px dashed var(--rule);font-size:16px;color:var(--soft)}
+.q-count{margin:0 0 6px;font-size:15px;color:var(--soft)}
+.q-next{display:block;margin-top:10px;font-size:17px;color:var(--ink)}
+.legal{max-width:1180px;margin:0 auto;padding:0 max(5vw,18px) 24px}
+.legal summary{font-size:15px;font-weight:600;color:var(--soft);padding:10px 0}
+.legal div{font-size:15px;color:var(--soft)}
 #online .topics{margin-top:12px}
 /* carousels */
 .car{position:relative;margin-top:26px}
@@ -267,8 +285,11 @@ main,footer,.a11y{position:relative;z-index:1}
 .fbslide{width:min(380px,84vw);display:flex;flex-direction:column;gap:12px}
 .fbslide .shot{margin:0}
 .gslide{width:min(360px,80vw)}
-.gslide .shot{margin:0;height:470px;display:grid;place-items:center;background:#efeae2}
-.gslide .shot img{width:auto;max-width:100%;max-height:100%;object-fit:contain}
+.gslide .shot{margin:0;max-height:470px;display:grid;place-items:center;background:#fff}
+.gslide .shot img{width:auto;max-width:100%;max-height:468px;object-fit:contain}
+.gslide figcaption{margin-top:10px;font:400 20px/1.25 "Secular One",sans-serif;color:var(--red)}
+#grades .track{align-items:flex-start}
+.proofnote{margin:6px 0 0;font-size:15px;color:var(--soft)}
 .lslide{width:min(300px,72vw)}
 .lslide .shot{margin:0}
 .lslide figcaption{margin-top:10px;color:var(--soft);font-size:15px}
@@ -281,6 +302,8 @@ main,footer,.a11y{position:relative;z-index:1}
 .arrow:hover{background:var(--blue);color:#fff}
 .arrow:active{transform:scale(.94)}
 .arrow:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.arrow.pp svg{width:18px;height:18px}
+.arrow[hidden]{display:none}.pp .i-play,.pp[aria-pressed="true"] .i-pause{display:none}.pp[aria-pressed="true"] .i-play{display:inline}
 .prog{flex:1;height:4px;border-radius:4px;background:var(--rule);overflow:hidden}
 .prog i{display:block;height:100%;width:20%;background:var(--blue);border-radius:4px;transition:width .4s ease}
 .checks.inline{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 28px;margin-top:20px}
@@ -288,7 +311,7 @@ main,footer,.a11y{position:relative;z-index:1}
 .rv{opacity:0;transform:translateY(22px);transition:opacity .8s ease,transform .8s cubic-bezier(.2,.7,.2,1)}
 .rv.in{opacity:1;transform:none}
 @media(max-width:900px){.checks.inline{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:640px){.gslide .shot{height:420px}}
+@media(max-width:640px){.gslide .shot{max-height:420px}.gslide .shot img{max-height:418px}}
 @media(prefers-reduced-motion:reduce){.track{scroll-behavior:auto}.rv{opacity:1;transform:none;transition:none}.slide,.shot,.prog i{transition:none}}
 
 @media(max-width:900px){.hero,.two,.sample{grid-template-columns:minmax(0,1fr)}.trust{grid-template-columns:repeat(2,minmax(0,1fr))}.pages{height:clamp(300px,88vw,560px)}}
@@ -297,8 +320,12 @@ main,footer,.a11y{position:relative;z-index:1}
   .principles,.steps{grid-template-columns:minmax(0,1fr)}.steps li{padding-top:0;padding-inline-start:68px;min-height:52px}
   .hero .ctas .btn,.cta-card .btn{width:100%}.wall{columns:1}
   .float{display:none}
-  .sticky{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:color-mix(in srgb,var(--bg) 94%,transparent);backdrop-filter:blur(8px);border-top:1px solid var(--rule)}
-  .sticky .btn{width:100%}}
+  .sticky{display:flex;position:fixed;inset-inline:0;bottom:0;z-index:30;padding:10px 14px calc(10px + env(safe-area-inset-bottom));background:var(--bg);border-top:1px solid var(--rule);transform:translateY(110%);visibility:hidden;transition:transform .3s ease,visibility .3s}
+  .sticky.show{transform:none;visibility:visible}
+  .sticky .btn{width:100%}
+  header{backdrop-filter:none;background:var(--bg)}.bar .btn{display:none}
+  .bgfx span:nth-child(even){display:none}}
+@media(min-width:901px){.bgfx{-webkit-mask-image:linear-gradient(to right,#000 0 12%,rgba(0,0,0,.35) 30% 70%,#000 88%);mask-image:linear-gradient(to right,#000 0 12%,rgba(0,0,0,.35) 30% 70%,#000 88%)}}
 @media(prefers-reduced-motion:reduce){.spread,.cover,.pages .shot{transition:none}html{scroll-behavior:auto}}
 </style>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"EducationalOrganization","name":"RoEnglish - English with Roi","description":"שיעורי אנגלית אונליין לכיתות ז׳–י״ב, הכנה לבגרות ולחמש יחידות ואנגלית מדוברת.","telephone":"+972558830308","areaServed":"IL","availableLanguage":["he","en"]}</script>
@@ -326,7 +353,7 @@ main,footer,.a11y{position:relative;z-index:1}
     <div class="wrap">
       <div class="hero">
         <div>
-          <span class="online"><i></i>שיעורים אונליין מכל הארץ</span>
+          <span class="online"><i></i>שיעורים אונליין, לתלמידים מכל הארץ</span>
           <h1>אנגלית בביטחון.<br>בכיתה ובחיים.</h1>
           <p class="lead">שיעורי אנגלית אונליין לכיתות ז׳–י״ב: פרטי, זוג או קבוצה קטנה. הסבר בעברית צעד אחרי צעד, הכנה לבגרות ולחמש יחידות, ואנגלית מדוברת שמשתמשים בה גם מחוץ לכיתה.</p>
           <div class="ctas">
@@ -337,10 +364,10 @@ main,footer,.a11y{position:relative;z-index:1}
         <div class="book open" id="book" aria-label="מחברת RoEnglish פתוחה">
           <div class="spread">
             <div class="pg" aria-hidden="true">
-              <div class="day">Lesson 1</div>
-              <div class="line">He <span class="fix">plays</span><s>play</s> football.</div>
-              <div class="note"><b>קבוצה אישית</b><br>מוסיפים <span class="hand">s</span> לפועל</div>
-              <div class="tick">✓ now I get it</div>
+              <div class="day" lang="en">Lesson 1</div>
+              <div class="line" lang="en">He <span class="fix">plays</span><s>play</s> football.</div>
+              <div class="note"><b>קבוצה אישית</b><br>מוסיפים <span class="hand" lang="en">s</span> לפועל</div>
+              <div class="tick" lang="en">✓ now I get it</div>
             </div>
             <div class="cover">
               <div class="face front" aria-hidden="true">
@@ -348,7 +375,7 @@ main,footer,.a11y{position:relative;z-index:1}
                 <span class="label">כיתות ז׳–י״ב</span>
               </div>
               <div class="face back">
-                <h4>מה במחברת</h4>
+                <div class="bh">מה במחברת</div>
                 <ol>
                   <li><a href="#reviews">המלצות</a></li>
                   <li><a href="#grades">ציונים</a></li>
@@ -362,53 +389,75 @@ main,footer,.a11y{position:relative;z-index:1}
         </div>
       </div>
       <div class="trust">
-        <div><strong>יותר מ-7 שנים</strong><span>של הוראה פרטנית, מאז 2018</span></div>
+        <div><strong>יותר מ-7 שנים</strong><span>של הוראה פרטית, מאז 2018</span></div>
         <div><strong>מאות תלמידים</strong><span>בכל הגילאים והרמות</span></div>
         <div><strong>עשרות תלמידים</strong><span>שסיימו 5 יחידות בהצלחה רבה</span></div>
-        <div><strong>אונליין</strong><span>ב-Google Meet, מכל מקום בארץ</span></div>
+        <div><strong>אונליין</strong><span>שיעורים חיים ב-Google Meet</span></div>
       </div>
     </div>
   </section>
 
-  <section class="band lined" id="reviews">
+    <section class="band lined" id="reviews">
     <div class="wrap">
       <h2>מה ההורים כותבים</h2>
       <figure class="star">
-        <blockquote>אין על רועי. שני הבנים שלי למדו אצלו, ואחד עדיין לומד. הם העלו ציונים, ורמת האנגלית שלהם היא של 5 יחידות. ילד שהיה שונא שיעורי אנגלית, היום הוא בין הראשונים. אלוף!</blockquote>
-        <figcaption>חנה<span>אמא לשני תלמידים</span></figcaption>
+        <div><blockquote>״אין על רועי, שני הבנים שלי למדו אצלו, אחד עדיין לומד. העלו ציונים ורמת אנגלית של 5 יחידות, מילד שהיה שונא שיעורי אנגלית. היום הוא בין הראשונים. אלוף״</blockquote>
+        <figcaption>חנה<span>אמא לשני תלמידים, מתוך תגובה בפייסבוק</span></figcaption></div>
+        <button class="shot" type="button"><img src="img2/fb01.jpg" width="736" height="250" loading="lazy" alt="התגובה המקורית בפייסבוק: אין על רועי, שני הבנים שלי למדו אצלו, אחד עדיין לומד העלו ציונים ורמת אנגלית של 5 יחידות מילד שהיה שונא שיעורי אנגלית היום הוא בין הראשונים אלוף"></button>
       </figure>
-      <div class="car" data-auto="4200"><div class="track" tabindex="0" aria-label="המלצות של הורים, אפשר לדפדף"><div class="slide fbslide"><button class="shot" type="button"><img src="../img2/msg1.jpg" width="760" height="398" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/msg2.jpg" width="760" height="225" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb01.jpg" width="736" height="250" loading="lazy" alt="המלצה של הורה"></button></div><div class="slide fbslide"><button class="shot" type="button"><img src="../img2/fb02.jpg" width="736" height="321" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb03.jpg" width="736" height="183" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb04.jpg" width="736" height="218" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb05.jpg" width="736" height="161" loading="lazy" alt="המלצה של הורה"></button></div><div class="slide fbslide"><button class="shot" type="button"><img src="../img2/fb06.jpg" width="736" height="186" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb07.jpg" width="736" height="154" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb08.jpg" width="736" height="184" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb09.jpg" width="736" height="153" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb10.jpg" width="736" height="155" loading="lazy" alt="המלצה של הורה"></button></div><div class="slide fbslide"><button class="shot" type="button"><img src="../img2/fb11.jpg" width="736" height="184" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb12.jpg" width="736" height="151" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb13.jpg" width="736" height="154" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb14.jpg" width="736" height="153" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb15.jpg" width="736" height="154" loading="lazy" alt="המלצה של הורה"></button></div><div class="slide fbslide"><button class="shot" type="button"><img src="../img2/fb16.jpg" width="736" height="142" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb17.jpg" width="736" height="117" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb18.jpg" width="736" height="121" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb19.jpg" width="736" height="120" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb20.jpg" width="736" height="83" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb21.jpg" width="736" height="119" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb22.jpg" width="736" height="116" loading="lazy" alt="המלצה של הורה"></button></div><div class="slide fbslide"><button class="shot" type="button"><img src="../img2/fb23.jpg" width="736" height="119" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb24.jpg" width="736" height="121" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb25.jpg" width="736" height="116" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb26.jpg" width="736" height="116" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb27.jpg" width="736" height="118" loading="lazy" alt="המלצה של הורה"></button><button class="shot" type="button"><img src="../img2/fb28.jpg" width="736" height="120" loading="lazy" alt="המלצה של הורה"></button></div></div><div class="car-nav"><button class="arrow prev" type="button" aria-label="הקודם"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="prog"><i></i></div><button class="arrow next" type="button" aria-label="הבא"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+      <div class="car" data-auto="4200" role="region" aria-roledescription="קרוסלה" aria-label="המלצות של הורים"><div class="track" tabindex="0" aria-label="המלצות של הורים, אפשר לדפדף"><div class="slide fbslide"><button class="shot" type="button"><img src="img2/msg1.jpg" width="760" height="398" loading="lazy" alt="הודעה מהורה בוואטסאפ: רציתי לשתף שבזכות פרסום שלך פניתי לרועי. בזכותו שלושה מתוך ארבעת ילדיי התחילו ללמוד אנגלית בשמחה. רועי הצליח לפצח את אלעד בני שממש לא אוהב לימודים. מאחלת לך נחת ותודה מקרב לב."></button><button class="shot" type="button"><img src="img2/msg2.jpg" width="760" height="225" loading="lazy" alt="הודעה מהורה בוואטסאפ: איזה כיף לשמוע. ליאור חזר מבסוט, אמר שממש עזרת לו ושנתת לו טיפים. תודה רבה רבה"></button><button class="shot" type="button"><img src="img2/fb02.jpg" width="736" height="321" loading="lazy" alt="תגובה בפייסבוק: בהצלחה רועי! אני אוהבת שדרך החיבור האישי אתה גורם לבן שלי לשבת שעה שלמה וללמוד אנגלית ואחר כך הוא מבקש שיעור נוסף. אתה יסודי, מתחיל מאותו מקום שיש קושי ומשם זורם ותופר את הלימוד בצורה מותאמת לילד. אתם גם משוחחים באנגלית, דבר שמגביר את הביטחון בשפה. כל הכבוד. ממליצה עליך מאוד."></button></div><div class="slide fbslide"><button class="shot" type="button"><img src="img2/fb03.jpg" width="736" height="183" loading="lazy" alt="תגובה בפייסבוק: הבת שלי לומדת אצל רועי, היא ממש מתקדמת ורוצה לבוא לשיעור, וזה אחרי שהיא פסלה מלא מורים. וגם רועי עושה מאמץ כדי שהילדה תצליח."></button><button class="shot" type="button"><img src="img2/fb04.jpg" width="736" height="218" loading="lazy" alt="תגובה בפייסבוק: מצטרפת להמלצות! בני בכיתה ז׳ לומד עם רועי מזה מספר חודשים ונהנה משיפור משמעותי באנגלית ובביטחון העצמי, שרועי מחזק אצלו כלפי השפה והיכולת שלו ללמוד."></button><button class="shot" type="button"><img src="img2/fb05.jpg" width="736" height="161" loading="lazy" alt="תגובה בפייסבוק: המלצה חמה! רועי מורה שמשקיע, עוקב מקרוב, מעודד ומקדם מאוד! והכול תוך כדי לימוד חווייתי ומהנה."></button><button class="shot" type="button"><img src="img2/fb06.jpg" width="736" height="186" loading="lazy" alt="תגובה בפייסבוק: מומלץ! סופר מקצועי, עם ים סבלנות ומצליח להתאים את עצמו לכל תלמיד באופן אישי. שלושת ילדיי לומדים אצלו."></button><button class="shot" type="button"><img src="img2/fb07.jpg" width="736" height="154" loading="lazy" alt="תגובה בפייסבוק: הבן שלי אצלו כבר כמה שנים, מורה תותח וקשוב שמביא להצלחות גדולות! ממליצה בחום."></button></div><div class="slide fbslide"><button class="shot" type="button"><img src="img2/fb08.jpg" width="736" height="184" loading="lazy" alt="תגובה בפייסבוק: בחור מקסים, לימד גם את הבכור שלי שסיים תיכון בהצלחה רבה באנגלית, ועכשיו את אחיו. תודה רבה רבה."></button><button class="shot" type="button"><img src="img2/fb09.jpg" width="736" height="153" loading="lazy" alt="תגובה בפייסבוק: בהחלט ממליצה. הבן שלי לומד כבר כמה שנים אצל רועי והוא מאוד מרוצה. קשוב, אכפתי ויודע להתחבר לילדים."></button><button class="shot" type="button"><img src="img2/fb10.jpg" width="736" height="155" loading="lazy" alt="תגובה בפייסבוק: ממליצה בחום על רועי, הוא המורה של שני הבנים שלי מתחילת השנה וכבר רואים תוצאות!"></button><button class="shot" type="button"><img src="img2/fb11.jpg" width="736" height="184" loading="lazy" alt="תגובה בפייסבוק: ממליצה בחום! מצליח להתחבר ולהעביר את החומר באופן מקצועי וחווייתי. יסודי ומעורר מוטיבציה להמשך למידה."></button><button class="shot" type="button"><img src="img2/fb12.jpg" width="736" height="151" loading="lazy" alt="תגובה בפייסבוק: מלמד שני בניי. אנחנו מרוצים מאוד, וחל שיפור משמעותי."></button></div><div class="slide fbslide"><button class="shot" type="button"><img src="img2/fb13.jpg" width="736" height="154" loading="lazy" alt="תגובה בפייסבוק: רועי מושלם! מומלץ ביותר. לימד את הבת שלי והיינו סופר מרוצות."></button><button class="shot" type="button"><img src="img2/fb14.jpg" width="736" height="153" loading="lazy" alt="תגובה בפייסבוק: היי, ממליצה על רועי בחום, הוא מאוד אכפתי ומקצועי. הבן שלי מאוד אוהב ללמוד איתו."></button><button class="shot" type="button"><img src="img2/fb16.jpg" width="736" height="142" loading="lazy" alt="תגובה בפייסבוק: מומלץ מאוד, מלמד עם המון סבלנות, ידע והשקעה. מדהים."></button><button class="shot" type="button"><img src="img2/fb17.jpg" width="736" height="117" loading="lazy" alt="תגובה בפייסבוק: אין על רועי. יש לו המון סבלנות. מקצועי ואכפתי."></button><button class="shot" type="button"><img src="img2/fb18.jpg" width="736" height="121" loading="lazy" alt="תגובה בפייסבוק: רועי, אלוף עולם ומאוד מקצועי."></button><button class="shot" type="button"><img src="img2/fb19.jpg" width="736" height="120" loading="lazy" alt="תגובה בפייסבוק: מורה מצוין והבן שלי ממש התחבר אליו."></button></div><div class="slide fbslide"><button class="shot" type="button"><img src="img2/fb20.jpg" width="736" height="83" loading="lazy" alt="תגובה בפייסבוק: רועי מקסים! יסודי, מקצועי. זכינו. ממליצה בחום."></button><button class="shot" type="button"><img src="img2/fb21.jpg" width="736" height="119" loading="lazy" alt="תגובה בפייסבוק: רועי האלוף!"></button><button class="shot" type="button"><img src="img2/fb22.jpg" width="736" height="116" loading="lazy" alt="תגובה בפייסבוק: מומלץ בחום, חמד של בחור, אלוף."></button><button class="shot" type="button"><img src="img2/fb23.jpg" width="736" height="119" loading="lazy" alt="תגובה בפייסבוק: מומלץ בחום!"></button><button class="shot" type="button"><img src="img2/fb24.jpg" width="736" height="121" loading="lazy" alt="תגובה בפייסבוק: אלוף, מומלץ ביותר."></button><button class="shot" type="button"><img src="img2/fb25.jpg" width="736" height="116" loading="lazy" alt="תגובה בפייסבוק: מומלץ בחום."></button><button class="shot" type="button"><img src="img2/fb26.jpg" width="736" height="116" loading="lazy" alt="תגובה בפייסבוק: ממליצה מאוד על רועי!"></button></div><div class="slide fbslide"><button class="shot" type="button"><img src="img2/fb27.jpg" width="736" height="118" loading="lazy" alt="תגובה בפייסבוק: ממליצה בחום!"></button><button class="shot" type="button"><img src="img2/fb28.jpg" width="736" height="120" loading="lazy" alt="תגובה בפייסבוק: מומלץ בחום!"></button></div></div><div class="car-nav"><button class="arrow prev" type="button" aria-label="הקודם"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow pp" type="button" aria-label="עצירת ההחלפה האוטומטית" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path class="i-play" d="M7 5l12 7-12 7z" fill="currentColor"/></svg></button><div class="prog"><i></i></div><button class="arrow next" type="button" aria-label="הבא"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
       <div class="ctas">
         <a class="btn btn-main" data-wa href="https://wa.me/972558830308" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>רוצים לשמוע איך זה יעבוד אצלכם?</a>
       </div>
     </div>
   </section>
 
-  <section class="band" id="grades">
+    <section class="band" id="grades">
     <div class="wrap">
       <h2>ציונים של תלמידים</h2>
-      <div class="car" data-auto="3600"><div class="track" tabindex="0" aria-label="ציונים והודעות מהורים, אפשר לדפדף"><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr01.jpg" width="820" height="404" loading="lazy" alt="100 בבגרות באנגלית"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr02.jpg" width="820" height="885" loading="lazy" alt="בגרות מודול E"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr03.jpg" width="820" height="427" loading="lazy" alt="בגרות מודול E"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr04.jpg" width="820" height="1168" loading="lazy" alt="93 במבחן מודול E"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr05.jpg" width="820" height="301" loading="lazy" alt="99 באנגלית"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr06.jpg" width="820" height="512" loading="lazy" alt="91 במבחן באנגלית"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr07.jpg" width="820" height="472" loading="lazy" alt="91 במבחן"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr08.jpg" width="820" height="138" loading="lazy" alt="100 בבוחן"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr09.jpg" width="820" height="268" loading="lazy" alt="100 במבחן"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr10.jpg" width="820" height="489" loading="lazy" alt="98 במבחן"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr11.jpg" width="820" height="138" loading="lazy" alt="95 בהכתבה"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr12.jpg" width="820" height="1068" loading="lazy" alt="96 באנגלית"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr13.jpg" width="820" height="721" loading="lazy" alt="85 במבחן"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr14.jpg" width="820" height="209" loading="lazy" alt="100 במבדק"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr15.jpg" width="820" height="160" loading="lazy" alt="98 במבחן"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr16.jpg" width="720" height="198" loading="lazy" alt="100 במשימת הערכה"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr17.jpg" width="820" height="245" loading="lazy" alt="98 במשימת הערכה"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr18.jpg" width="820" height="468" loading="lazy" alt="95 במבחן"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr19.jpg" width="720" height="222" loading="lazy" alt="94 במבחן"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr20.jpg" width="820" height="137" loading="lazy" alt="90 בבוחן אוצר מילים"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr21.jpg" width="820" height="144" loading="lazy" alt="88 במבחן"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr22.jpg" width="820" height="663" loading="lazy" alt="93 במבחן"></button></div><div class="slide gslide"><button class="shot" type="button"><img src="../img2/gr23.jpg" width="820" height="461" loading="lazy" alt="93 במבחן כיתה ט׳"></button></div></div><div class="car-nav"><button class="arrow prev" type="button" aria-label="הקודם"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="prog"><i></i></div><button class="arrow next" type="button" aria-label="הבא"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
-      <div class="cta-card">
-        <div>
-          <h3>ההודעה הבאה יכולה להיות שלכם</h3>
-          <p>כתבו לי באיזו כיתה התלמיד, כמה יחידות או באיזו הקבצה הוא לומד, ומה מטריד אתכם. אחזור אליכם ונבנה יחד תוכנית.</p>
+      <div class="car" data-auto="3600" role="region" aria-roledescription="קרוסלה" aria-label="ציונים של תלמידים"><div class="track" tabindex="0" aria-label="ציונים של תלמידים, אפשר לדפדף"><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr02.jpg" width="820" height="885" loading="lazy" alt="99 בבחינת הבגרות, מודול E"></button><figcaption aria-hidden="true">99 בבחינת הבגרות, מודול E</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr03.jpg" width="820" height="427" loading="lazy" alt="100 בבחינת הבגרות, מודול E"></button><figcaption aria-hidden="true">100 בבחינת הבגרות, מודול E</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr01.jpg" width="820" height="404" loading="lazy" alt="100 בבגרות באנגלית"></button><figcaption aria-hidden="true">100 בבגרות באנגלית</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr04.jpg" width="820" height="1168" loading="lazy" alt="93 במבחן מודול E"></button><figcaption aria-hidden="true">93 במבחן מודול E</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr05.jpg" width="820" height="301" loading="lazy" alt="99 באנגלית"></button><figcaption aria-hidden="true">99 באנגלית</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr06.jpg" width="820" height="512" loading="lazy" alt="91 במבחן באנגלית"></button><figcaption aria-hidden="true">91 במבחן באנגלית</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr07.jpg" width="820" height="472" loading="lazy" alt="91 במבחן"></button><figcaption aria-hidden="true">91 במבחן</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr08.jpg" width="820" height="138" loading="lazy" alt="100 בבוחן"></button><figcaption aria-hidden="true">100 בבוחן</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr09.jpg" width="820" height="268" loading="lazy" alt="100 במבחן"></button><figcaption aria-hidden="true">100 במבחן</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr10.jpg" width="820" height="489" loading="lazy" alt="98 במבחן"></button><figcaption aria-hidden="true">98 במבחן</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr11.jpg" width="820" height="138" loading="lazy" alt="95 בהכתבה"></button><figcaption aria-hidden="true">95 בהכתבה</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr12.jpg" width="820" height="1068" loading="lazy" alt="96 באנגלית"></button><figcaption aria-hidden="true">96 באנגלית</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr13.jpg" width="820" height="721" loading="lazy" alt="85 במבחן"></button><figcaption aria-hidden="true">85 במבחן</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr14.jpg" width="820" height="209" loading="lazy" alt="100 במבדק"></button><figcaption aria-hidden="true">100 במבדק</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr15.jpg" width="820" height="160" loading="lazy" alt="98 במבחן"></button><figcaption aria-hidden="true">98 במבחן</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr16.jpg" width="720" height="198" loading="lazy" alt="100 במשימת הערכה"></button><figcaption aria-hidden="true">100 במשימת הערכה</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr17.jpg" width="820" height="245" loading="lazy" alt="98 במשימת הערכה"></button><figcaption aria-hidden="true">98 במשימת הערכה</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr18.jpg" width="820" height="468" loading="lazy" alt="95 במבחן"></button><figcaption aria-hidden="true">95 במבחן</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr19.jpg" width="720" height="222" loading="lazy" alt="94 במבחן"></button><figcaption aria-hidden="true">94 במבחן</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr20.jpg" width="820" height="137" loading="lazy" alt="90 בבוחן אוצר מילים"></button><figcaption aria-hidden="true">90 בבוחן אוצר מילים</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr21.jpg" width="820" height="144" loading="lazy" alt="88 במבחן"></button><figcaption aria-hidden="true">88 במבחן</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr22.jpg" width="820" height="663" loading="lazy" alt="93 במבחן"></button><figcaption aria-hidden="true">93 במבחן</figcaption></figure><figure class="slide gslide"><button class="shot" type="button"><img src="img2/gr23.jpg" width="820" height="461" loading="lazy" alt="93 במבחן כיתה ט׳"></button><figcaption aria-hidden="true">93 במבחן כיתה ט׳</figcaption></figure></div><div class="car-nav"><button class="arrow prev" type="button" aria-label="הקודם"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><button class="arrow pp" type="button" aria-label="עצירת ההחלפה האוטומטית" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="i-pause" d="M8 5v14M16 5v14" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round"/><path class="i-play" d="M7 5l12 7-12 7z" fill="currentColor"/></svg></button><div class="prog"><i></i></div><button class="arrow next" type="button" aria-label="הבא"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+      <p class="proofnote">צילומי מסך אמיתיים שקיבלתי מהורים ומתלמידים. שמות המשפחה טושטשו.</p>
+    </div>
+  </section>
+
+    <section class="band lined" id="match">
+    <div class="wrap">
+      <div class="quiz" id="quiz">
+        <div class="q-head">
+          <h2>איזה מסלול מתאים לכם?</h2>
+          <p class="lead">שלוש שאלות קצרות, ותקבלו הודעה מוכנה לשליחה אליי בוואטסאפ.</p>
+          <div class="q-steps" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
         </div>
-        <a class="btn btn-white" data-wa href="https://wa.me/972558830308" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>שלחו הודעה בוואטסאפ</a>
+        <div class="q-body">
+          <p class="q-count" id="qcount" aria-live="polite">שאלה 1 מתוך 3</p>
+          <fieldset class="q-step on" data-k="grade">
+            <legend>באיזו כיתה התלמיד?</legend>
+            <div class="opts"><button type="button">ז׳–ט׳</button><button type="button">י׳</button><button type="button">י״א</button><button type="button">י״ב</button></div>
+          </fieldset>
+          <fieldset class="q-step" data-k="goal">
+            <legend>מה הכי חשוב לכם עכשיו?</legend>
+            <div class="opts"><button type="button">לשפר ציונים</button><button type="button">להגיע ל-5 יחידות</button><button type="button">להתכונן לבגרות שמתקרבת</button><button type="button">לדבר אנגלית בביטחון</button><button type="button">ראיון באנגלית / מחנה קיץ בחו״ל</button><button type="button">לשמור על הרמה (דובר אנגלית / חזר מחו״ל)</button></div>
+          </fieldset>
+          <fieldset class="q-step" data-k="size">
+            <legend>איך תרצו ללמוד?</legend>
+            <div class="opts"><button type="button">שיעור פרטי</button><button type="button">זוג</button><button type="button">קבוצה קטנה</button><button type="button">עוד לא יודעים</button></div>
+          </fieldset>
+          <div class="q-step q-done" data-k="done">
+            <p class="q-sum" id="qsum" aria-live="polite"></p>
+            <div class="ctas">
+              <a class="btn btn-main" id="qsend" href="https://wa.me/972558830308" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>שליחת ההודעה בוואטסאפ</a>
+              <button class="btn btn-line" type="button" id="qreset">להתחיל מחדש</button>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
 
-  <section class="band lined" id="why">
-    <div class="wrap">
-      <h2>למה ללמוד איתי</h2>
-      <p class="lead">שיעורים פרטיים וקבוצות קטנות, עם תוכנית אישית ומורה אחד שמכיר את התלמיד לעומק.</p>
-      <div class="advs"><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>תוכנית לימודים אישית</h3><p>מתחילים במבחן אבחון, ובונים תוכנית לפי הפערים והמטרות של התלמיד: מבחנים, בגרות, דיבור או ראיון באנגלית.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>פרטי, זוג או קבוצה קטנה</h3><p>שיעור אחד על אחד, בזוג, או בקבוצה של עד 5 תלמידים. כל תלמיד מקבל תשומת לב, בלי כיתה עמוסה.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>אנגלית מדוברת בכל שיעור</h3><p>נוסף על דקדוק וחומר למבחן, מדברים באנגלית בכל שיעור, כדי שהתלמיד ירגיש בטוח לדבר בכל מצב.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>מכל מקום בארץ</h3><p>שיעורים חיים אונליין ב-Google Meet. כל מה שצריך זה מחשב או טאבלט וחיבור לאינטרנט.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>ליווי גם בין השיעורים</h3><p>שאלות בוואטסאפ כשנתקעים בשיעורי בית, ודוח חודשי להורים על מה השתפר ועל מה עובדים.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>חומרים שנכתבים בשביל התלמיד</h3><p>דפי עבודה ותרגול ברמה שלו, מהקל אל הקשה, לפי מה שהוא צריך עכשיו.</p></div></div>
-    </div>
-  </section>
-
-  <section class="band" id="concerns">
+    <section class="band" id="concerns">
     <div class="wrap">
       <h2>נשמע מוכר?</h2>
+      <div class="cgrid">
       <ul class="concerns">
         <li>חזר מבחן באנגלית עם ציון נמוך, ואתם לא בטוחים מה בדיוק לא ברור.</li>
         <li>הילד אומר "אני פשוט לא טוב באנגלית" וכבר לא מנסה.</li>
@@ -416,29 +465,53 @@ main,footer,.a11y{position:relative;z-index:1}
         <li>מתלבטים אם להישאר בארבע יחידות או לנסות להגיע לחמש.</li>
         <li>הילד מסתדר בכיתה, אבל לא מעז לדבר אנגלית כשצריך באמת.</li>
       </ul>
-      <p class="aside">רוב ההורים פונים אליי אחרי ציון לא טוב, אבל אפשר להתחיל גם לפני המבחן הבא.</p>
+      <div class="pin">
+        <p class="aside">רוב ההורים פונים אליי אחרי ציון לא טוב, אבל אפשר להתחיל גם לפני המבחן הבא.</p>
+        <a class="btn btn-main" data-wa data-msg="היי רועי, הגעתי מהאתר. רציתי לספר מה קורה אצלנו באנגלית. התלמיד/ה בכיתה: " href="https://wa.me/972558830308" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>לספר לי מה קורה אצלכם</a>
+      </div>
+      </div>
     </div>
   </section>
 
-  <section class="band lined" id="method">
+    <section class="band lined" id="why">
+    <div class="wrap">
+      <h2>למה ללמוד איתי</h2>
+      <p class="lead">שיעורים פרטיים וקבוצות קטנות, עם תוכנית אישית ומורה אחד שמכיר את התלמיד לעומק.</p>
+      <div class="advs"><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>תוכנית לימודים אישית</h3><p>מתחילים במבחן אבחון, ובונים תוכנית לפי הפערים והמטרות של התלמיד: מבחנים, בגרות, דיבור או ראיון באנגלית.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>פרטי, זוג או קבוצה קטנה</h3><p>שיעור אחד על אחד, בזוג, או בקבוצה של עד 5 תלמידים. כל תלמיד מקבל תשומת לב, בלי כיתה עמוסה.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>אנגלית מדוברת בכל שיעור</h3><p>חוץ מדקדוק וחומר למבחן, מדברים באנגלית בכל שיעור, כדי שהתלמיד ירגיש בטוח לדבר בכל מצב.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>לומדים מהבית</h3><p>שיעורים בזמן אמת ב-Google Meet. כל מה שצריך זה מחשב או טאבלט וחיבור לאינטרנט.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>ליווי גם בין השיעורים</h3><p>שאלות בוואטסאפ כשנתקעים בשיעורי בית, ודוח חודשי להורים על מה השתפר ועל מה עובדים.</p></div><div class="adv"><span class="box" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></span><h3>חומרים שנכתבים בשביל התלמיד</h3><p>דפי עבודה ותרגול ברמה שלו, מהקל אל הקשה, לפי מה שהוא צריך עכשיו.</p></div></div>
+    </div>
+  </section>
+
+    <section class="band" id="method">
     <div class="wrap">
       <h2>השיטה: קודם מבינים, אחר כך מתרגלים</h2>
-      <p class="lead">אני רועי, ואני מלמד אנגלית באופן פרטני מאז 2018. לימדתי מאות תלמידים בכל הגילאים והרמות, והבאתי אותם להצלחה. אני מלמד כל נושא מהבסיס, בשפה שהתלמיד מבין, עד שהוא יודע לפתור לבד.</p>
+      <p class="lead">אני רועי, ואני מלמד אנגלית בשיעורים פרטיים מאז 2018. לימדתי מאות תלמידים בכל הגילאים והרמות, והבאתי אותם להצלחה. אני מלמד כל נושא מהבסיס, בשפה שהתלמיד מבין, עד שהוא יודע לפתור לבד.</p>
       <div class="principles">
         <div><h3>הבנה במקום שינון</h3><p>תלמיד שמבין את הכלל לא צריך לזכור מאה דוגמאות. הוא יודע לפתור גם שאלה שלא ראה קודם.</p></div>
         <div><h3>קודם בסיס חזק</h3><p>הרבה קושי בכיתה י׳ מתחיל בפער מכיתה ז׳. סוגרים את הפער הזה קודם, ורק אז מתקדמים.</p></div>
-        <div><h3>עברית שנעלמת בהדרגה</h3><p>בהתחלה מסבירים בעברית כדי שיהיה ברור. ככל שהביטחון עולה, עוברים יותר ויותר לאנגלית.</p></div>
+        <div><h3>מעברית לאנגלית, בהדרגה</h3><p>בהתחלה מסבירים בעברית כדי שיהיה ברור. ככל שהביטחון עולה, עוברים יותר ויותר לאנגלית.</p></div>
         <div><h3>מתכוננים לבגרות עצמה</h3><p>לומדים איך קוראים טקסט ואיך ניגשים לכל סוג שאלה בבחינה, ומה שנלמד נשאר גם אחרי המבחן.</p></div>
       </div>
       <div class="ex" aria-label="דוגמה מתוך שיעור">
-        <span class="hand">I / you / we / they <em>play</em></span>
-        <span class="hand">he / she / it <em>plays</em></span>
-        <span>ככה אני מלמד את ההווה הפשוט: <b>"קבוצה כללית"</b> ו<b>"קבוצה אישית"</b>, כי he she it נשמע כמו "אישית".</span>
+        <span class="hand" lang="en">I / you / we / they <em>play</em></span>
+        <span class="hand" lang="en">he / she / it <em>plays</em></span>
+        <span>ככה אני מלמד את ההווה הפשוט: <span lang="en">I / you / we / they</span> הם <b>״הקבוצה הכללית״</b>, ו-<span lang="en">he / she / it</span> הם <b>״הקבוצה האישית״</b> (כי <span lang="en">he-she-it</span> נשמע כמו ״אישית״). בקבוצה האישית מוסיפים <span class="hand" lang="en">s</span> לפועל.</span>
       </div>
     </div>
   </section>
 
-  <section class="band" id="spoken">
+    <section class="band lined" id="sample">
+    <div class="wrap">
+      <h2>טעימה מהחומרים</h2>
+      <div class="car"><div class="track" tabindex="0" aria-label="עמודים מחומרי הלימוד, אפשר לדפדף"><figure class="slide lslide"><button class="shot" type="button"><img src="img2/lesson1-600.webp" data-full="img2/lesson1.jpg" width="600" height="850" loading="lazy" alt="שיעור 61 · מודול E: מבנה הבחינה והשיטה"></button><figcaption><b>שיעור 61 · מודול E</b>מבנה הבחינה והשיטה</figcaption></figure><figure class="slide lslide"><button class="shot" type="button"><img src="img2/lesson2-600.webp" data-full="img2/lesson2.jpg" width="600" height="850" loading="lazy" alt="שיעור 61 · מודול E: טקסט מקורי ו״ככה אני פותר״"></button><figcaption><b>שיעור 61 · מודול E</b>טקסט מקורי ו"ככה אני פותר"</figcaption></figure><figure class="slide lslide"><button class="shot" type="button"><img src="img2/lesson3-600.webp" data-full="img2/lesson3.jpg" width="600" height="850" loading="lazy" alt="שיעור 61 · מודול E: תרגול לכל סוג שאלה"></button><figcaption><b>שיעור 61 · מודול E</b>תרגול לכל סוג שאלה</figcaption></figure><figure class="slide lslide"><button class="shot" type="button"><img src="img2/lesson5-600.webp" data-full="img2/lesson5.jpg" width="600" height="850" loading="lazy" alt="שיעור 56 · משפטי תנאי: ארבעת התנאים בטבלה אחת"></button><figcaption><b>שיעור 56 · משפטי תנאי</b>ארבעת התנאים בטבלה אחת</figcaption></figure><figure class="slide lslide"><button class="shot" type="button"><img src="img2/lesson6-600.webp" data-full="img2/lesson6.jpg" width="600" height="850" loading="lazy" alt="שיעור 56 · משפטי תנאי: תרגול בשלוש רמות: קל, בינוני, קשה"></button><figcaption><b>שיעור 56 · משפטי תנאי</b>תרגול בשלוש רמות: קל, בינוני, קשה</figcaption></figure></div><div class="car-nav"><button class="arrow prev" type="button" aria-label="הקודם"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="prog"><i></i></div><button class="arrow next" type="button" aria-label="הבא"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
+      <ul class="checks inline">
+        <li><svg><use href="#check"/></svg><div><b>"זוכרים מהשיעורים הקודמים?"</b>כל שיעור מתחבר למה שכבר למדנו.</div></li>
+        <li><svg><use href="#check"/></svg><div><b>"ככה אני פותר"</b>שאלה אחת שפותרים יחד, צעד אחרי צעד.</div></li>
+        <li><svg><use href="#check"/></svg><div><b>תרגול בשלוש רמות</b>קל, בינוני וקשה, עם בדיקה עצמית בסוף.</div></li>
+      </ul>
+    </div>
+  </section>
+
+    <section class="band" id="spoken">
     <div class="wrap two spoken">
       <div>
         <h2>מעבר לחומר של בית הספר</h2>
@@ -450,32 +523,34 @@ main,footer,.a11y{position:relative;z-index:1}
           <li><svg><use href="#check"/></svg><div><b>הכנה לראיון באנגלית</b>מתרגלים את השאלות שבאמת שואלים, עד שהתשובות יוצאות טבעי.</div></li>
           <li><svg><use href="#check"/></svg><div><b>אנגלית לחו״ל ולחיים</b>להזמין, לשאול, להכיר חברים ולהסתדר לבד, בלי לתרגם בראש.</div></li>
         </ul>
-        <a class="btn btn-main" data-wa href="https://wa.me/972558830308" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>לשפר את האנגלית המדוברת</a>
+        <a class="btn btn-main" data-wa data-msg="היי רועי, הגעתי מהאתר. אשמח לשמוע על שיעורי אנגלית מדוברת. התלמיד/ה בכיתה: " href="https://wa.me/972558830308" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>לשפר את האנגלית המדוברת</a>
       </div>
       <div class="talk" aria-hidden="true">
-        <p class="bub them">Why do you want to join our summer camp?</p>
-        <p class="bub me">I <s>want meet</s> <span>want to meet</span> kids from all over the world.</p>
-        <p class="bub them">Great! What do you do in your free time?</p>
-        <p class="bub me">I play basketball and I love cooking.</p>
+        <p class="bub them" lang="en">Why do you want to join our summer camp?</p>
+        <p class="bub me" lang="en">I <s>want meet</s> <span>want to meet</span> kids from all over the world.</p>
+        <p class="bub them" lang="en">Great! What do you do in your free time?</p>
+        <p class="bub me" lang="en">I play basketball and I love cooking.</p>
       </div>
     </div>
   </section>
 
-  <section class="band lined" id="sample">
-    <div class="wrap">
-      <h2>טעימה מהחומרים</h2>
-      <div class="car"><div class="track" tabindex="0" aria-label="עמודים מחומרי הלימוד, אפשר לדפדף"><figure class="slide lslide"><button class="shot" type="button"><img src="../img2/lesson1.jpg" width="909" height="1287" loading="lazy" alt="שיעור 61 · מודול E: מבנה הבחינה והשיטה"></button><figcaption><b>שיעור 61 · מודול E</b>מבנה הבחינה והשיטה</figcaption></figure><figure class="slide lslide"><button class="shot" type="button"><img src="../img2/lesson2.jpg" width="909" height="1287" loading="lazy" alt="שיעור 61 · מודול E: טקסט מקורי ו"ככה אני פותר""></button><figcaption><b>שיעור 61 · מודול E</b>טקסט מקורי ו"ככה אני פותר"</figcaption></figure><figure class="slide lslide"><button class="shot" type="button"><img src="../img2/lesson3.jpg" width="909" height="1287" loading="lazy" alt="שיעור 61 · מודול E: תרגול לכל סוג שאלה"></button><figcaption><b>שיעור 61 · מודול E</b>תרגול לכל סוג שאלה</figcaption></figure><figure class="slide lslide"><button class="shot" type="button"><img src="../img2/lesson5.jpg" width="909" height="1287" loading="lazy" alt="שיעור 56 · משפטי תנאי: ארבעת התנאים בטבלה אחת"></button><figcaption><b>שיעור 56 · משפטי תנאי</b>ארבעת התנאים בטבלה אחת</figcaption></figure><figure class="slide lslide"><button class="shot" type="button"><img src="../img2/lesson6.jpg" width="909" height="1287" loading="lazy" alt="שיעור 56 · משפטי תנאי: תרגול בשלוש רמות: קל, בינוני, קשה"></button><figcaption><b>שיעור 56 · משפטי תנאי</b>תרגול בשלוש רמות: קל, בינוני, קשה</figcaption></figure></div><div class="car-nav"><button class="arrow prev" type="button" aria-label="הקודם"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button><div class="prog"><i></i></div><button class="arrow next" type="button" aria-label="הבא"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></button></div></div>
-      <ul class="checks inline">
-        <li><svg><use href="#check"/></svg><div><b>"זוכרים מהשיעורים הקודמים?"</b>כל שיעור מתחבר למה שכבר למדנו.</div></li>
-        <li><svg><use href="#check"/></svg><div><b>"ככה אני פותר"</b>שאלה אחת שפותרים יחד, צעד אחרי צעד.</div></li>
-        <li><svg><use href="#check"/></svg><div><b>תרגול בשלוש רמות</b>קל, בינוני וקשה, עם בדיקה עצמית בסוף.</div></li>
-      </ul>
+    <section class="band lined" id="native">
+    <div class="wrap two">
+      <div>
+        <h2>הילד נולד בחו״ל, או שמדברים אצלכם אנגלית בבית?</h2>
+        <p class="lead">ילדים שחזרו לארץ, או שמדברים אנגלית בבית, מאבדים הרבה מהאנגלית אחרי כמה שנים בישראל. אוצר המילים מצטמצם, והכתיבה והאיות נשארים מאחור.</p>
+        <p>אני מלמד גם תלמידים כאלה. המטרה בשיעורים היא לשמור על הרמה שהם הביאו איתם, ולחזק את מה שבדרך כלל חסר: כתיבה נכונה, איות, דקדוק ואוצר מילים ברמה של דוברי השפה.</p>
+        <a class="btn btn-line" data-wa data-msg="היי רועי, הגעתי מהאתר. התלמיד/ה דובר/ת אנגלית ואשמח לשמור על הרמה. כיתה: " href="https://wa.me/972558830308" target="_blank" rel="noopener">לשמור על האנגלית של הילד</a>
+      </div>
+      <div class="note-card" aria-hidden="true">
+        <p class="hand" lang="en">I <s>no</s> <span>know</span> what it <s>mens</s> <span>means</span>.</p>
+        <p class="hand" lang="en">We <s>was</s> <span>were</span> in London.</p>
+        <p class="nc">מדברים שוטף, אבל על הדף זה נראה אחרת.</p>
+      </div>
     </div>
   </section>
 
-
-
-  <section class="band" id="online">
+    <section class="band" id="online">
     <div class="wrap two">
       <div>
         <h2>איך זה עובד אונליין</h2>
@@ -485,7 +560,7 @@ main,footer,.a11y{position:relative;z-index:1}
         <ul class="topics" aria-label="על מה עובדים">
           <li>דקדוק ואוצר מילים</li><li>הבנת הנקרא</li><li>כתיבה</li><li>הכנה למבחנים ועזרה במשימות</li><li>השלמת פערים</li>
           <li>אנגלית מדוברת</li><li>הכנה לראיון באנגלית למחנה קיץ</li><li>מודול E</li><li>מודול G</li><li>בגרות בעל פה</li>
-          <li>ספרות: <span class="hand">The Wave, A Summer's Reading, Mr. Know-All</span></li>
+          <li>ספרות: <span class="hand" lang="en">The Wave, A Summer's Reading, Mr. Know-All</span></li>
         </ul>
       </div>
       <div>
@@ -493,74 +568,14 @@ main,footer,.a11y{position:relative;z-index:1}
           <h3>עם מי לומדים</h3>
           <div class="sizes"><span>שיעור פרטי</span><span>זוג</span><span>קבוצה קטנה, עד 5 תלמידים</span></div>
           <p>את המסלול מחליטים יחד אחרי שיחת ההיכרות ומבחן האבחון.</p>
-          <a class="btn btn-main" data-wa href="https://wa.me/972558830308" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>לבדוק איזה מסלול מתאים</a>
+          <a class="btn btn-main" href="#match">לבדוק איזה מסלול מתאים</a>
+          <p class="wl">קבוצות קטנות נפתחות לפי כיתה ולפי מספר יחידות או הקבצה. <a id="waitlist" href="https://wa.me/972558830308" target="_blank" rel="noopener">להצטרף לרשימה לקבוצה</a>, ואעדכן אתכם כשהקבוצה שלכם נפתחת.</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="band lined" id="match">
-    <div class="wrap">
-      <div class="quiz" id="quiz">
-        <div class="q-head">
-          <h2>איזה מסלול מתאים לכם?</h2>
-          <p class="lead">שלוש שאלות קצרות, ותקבלו הודעה מוכנה לשליחה אליי בוואטסאפ.</p>
-          <div class="q-steps" aria-hidden="true"><i class="on"></i><i></i><i></i></div>
-        </div>
-        <div class="q-body">
-          <fieldset class="q-step on" data-k="grade">
-            <legend>באיזו כיתה התלמיד?</legend>
-            <div class="opts"><button type="button">ז׳–ט׳</button><button type="button">י׳</button><button type="button">י״א</button><button type="button">י״ב</button><button type="button">דובר אנגלית / חזר מחו״ל</button></div>
-          </fieldset>
-          <fieldset class="q-step" data-k="goal">
-            <legend>מה הכי חשוב לכם עכשיו?</legend>
-            <div class="opts"><button type="button">לשפר ציונים</button><button type="button">להגיע ל-5 יחידות</button><button type="button">להתכונן לבגרות שמתקרבת</button><button type="button">לדבר אנגלית בביטחון</button><button type="button">ראיון באנגלית / מחנה קיץ בחו״ל</button><button type="button">לשמור על הרמה</button></div>
-          </fieldset>
-          <fieldset class="q-step" data-k="size">
-            <legend>איך תרצו ללמוד?</legend>
-            <div class="opts"><button type="button">שיעור פרטי</button><button type="button">בזוג</button><button type="button">קבוצה קטנה</button><button type="button">עוד לא יודעים</button></div>
-          </fieldset>
-          <div class="q-step q-done" data-k="done">
-            <p class="q-sum" id="qsum"></p>
-            <div class="ctas">
-              <a class="btn btn-main" id="qsend" href="https://wa.me/972558830308" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>שליחת ההודעה בוואטסאפ</a>
-              <button class="btn btn-line" type="button" id="qreset">להתחיל מחדש</button>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="band lined" id="groups">
-    <div class="wrap">
-      <div class="cta-card groups">
-        <div>
-          <h3>קבוצות קטנות לפי שכבה</h3>
-          <p>אני פותח קבוצות של עד 5 תלמידים, לפי כיתה ולפי מספר יחידות או הקבצה. השאירו פרטים בוואטסאפ, ואעדכן אתכם כשהקבוצה שלכם נפתחת.</p>
-        </div>
-        <a class="btn btn-white" id="waitlist" href="https://wa.me/972558830308" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>להצטרף לרשימה לקבוצה</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="band" id="native">
-    <div class="wrap two">
-      <div>
-        <h2>נולדו בחו״ל, או שאנגלית היא שפת האם?</h2>
-        <p class="lead">ילדים שחזרו לארץ, או שמדברים אנגלית בבית, מאבדים הרבה מהאנגלית אחרי כמה שנים בישראל. אוצר המילים מצטמצם, והכתיבה והאיות נשארים מאחור.</p>
-        <p>אני מלמד גם תלמידים כאלה. המטרה בשיעורים היא לשמור על הרמה שהם הביאו איתם, ולחזק את מה שבדרך כלל חסר: כתיבה נכונה, איות, דקדוק ואוצר מילים ברמה של דוברי השפה.</p>
-        <a class="btn btn-line" data-wa href="https://wa.me/972558830308" target="_blank" rel="noopener">לשמור על האנגלית שלהם</a>
-      </div>
-      <div class="note-card" aria-hidden="true">
-        <p class="hand">I <s>no</s> <span>know</span> what it <s>mens</s> <span>means</span>.</p>
-        <p class="hand">We <s>was</s> <span>were</span> in London.</p>
-        <p class="nc">מדברים שוטף, אבל על הדף זה נראה אחרת.</p>
-      </div>
-    </div>
-  </section>
-
-  <section class="band lined" id="start">
+    <section class="band lined" id="start">
     <div class="wrap">
       <h2>איך מתחילים</h2>
       <ol class="steps">
@@ -575,16 +590,15 @@ main,footer,.a11y{position:relative;z-index:1}
     </div>
   </section>
 
-  <section class="band" id="faq">
+    <section class="band" id="faq">
     <div class="wrap"><div class="faq">
       <h2>שאלות שהורים שואלים</h2>
-      <details><summary>אתם מבטיחים ציון?</summary><p>לא, ואני לא חושב שמורה רציני צריך להבטיח ציון. מה שאני כן מתחייב אליו: תלמיד שעובד איתי ברצינות יגיע לבגרות מוכן, כולל מי שמכוון לחמש יחידות.</p></details>
-      <details><summary>איך עובד שיעור אונליין?</summary><p>נכנסים לקישור של Google Meet מהבית. התלמיד רואה את החומר על המסך, שואל, פותר ומקבל הסבר, כמו בשיעור פנים אל פנים.</p></details>
-      <details><summary>מה צריך בשביל שיעור?</summary><p>מחשב או טאבלט וחיבור לאינטרנט. את הקישור לשיעור ואת החומרים אני שולח.</p></details>
+      <details><summary>אתה מבטיח ציון?</summary><p>לא, ואני לא חושב שמורה רציני צריך להבטיח ציון. מה שאני כן עושה: בונה תוכנית לפי מה שחסר, מסביר עד שהחומר ברור, מכין לבגרות עצמה, ומעדכן אתכם כל חודש איפה הילד עומד.</p></details>
+      <details><summary>מה צריך בשביל שיעור אונליין?</summary><p>מחשב או טאבלט וחיבור לאינטרנט. את הקישור ל-Google Meet ואת החומרים אני שולח, והתלמיד נכנס מהבית בשעה הקבועה.</p></details>
       <details><summary>כמה זמן נמשך שיעור?</summary><p>50 דקות, ביום ובשעה קבועים בכל שבוע.</p></details>
       <details><summary>מתי אפשר ללמוד?</summary><p>בוחרים יחד יום ושעה קבועים שמתאימים לכם, ושומרים עליהם כל שבוע.</p></details>
       <details><summary>לומדים רק לבגרות?</summary><p>לא. מכינים למבחנים ולבגרות, אבל בכל שיעור משלבים גם אנגלית מדוברת, כדי שהתלמיד ירגיש בטוח להשתמש באנגלית גם מחוץ לכיתה.</p></details>
-      <details><summary>הילד כבר מסתדר באנגלית בכיתה. זה מתאים גם לו?</summary><p>כן. אני מלמד גם תלמידים חזקים שרוצים לשפר את האנגלית שלהם באמת: לדבר שוטף, להתכונן לראיון באנגלית לקראת מחנה קיץ בארצות הברית, ולהסתדר בחו״ל.</p></details>
+      <details><summary>הילד כבר מסתדר באנגלית בכיתה. זה מתאים גם לו?</summary><p>כן. אפשר לעבוד על דיבור שוטף, ראיון באנגלית או כתיבה ברמה גבוהה יותר.</p></details>
       <details><summary>אפשר להצטרף באמצע השנה?</summary><p>כן. מתחילים במבחן אבחון, ובונים תוכנית לפי מה שחסר עכשיו ולפי המבחנים שמתקרבים.</p></details>
     </div></div>
   </section>
@@ -602,37 +616,46 @@ main,footer,.a11y{position:relative;z-index:1}
 <footer>
   <div class="wrap">
     <span>RoEnglish - English with Roi</span>
-    <span>שיעורי אנגלית אונליין מכל הארץ</span>
-    <a href="#accessibility" id="a11ylink">הצהרת נגישות</a>
+    <span>רועי צמח · מורה פרטי לאנגלית מאז 2018</span>
+    <span><a href="#privacy" id="privlink">פרטיות</a> · <a href="#accessibility" id="a11ylink">הצהרת נגישות</a></span>
   </div>
 </footer>
 
 <details class="a11y" id="accessibility">
   <summary>הצהרת נגישות</summary>
   <div>
-    <p>אני רוצה שכל מי שמגיע לאתר יוכל להשתמש בו בנוחות, כולל אנשים עם מוגבלות. האתר נבנה בהתאם להנחיות התקן הישראלי ת״י 5568 ולהנחיות WCAG 2.0 ברמה AA, ככל שהדבר אפשרי.</p>
+    <p>אני רוצה שכל מי שמגיע לאתר יוכל להשתמש בו בנוחות, כולל אנשים עם מוגבלות. האתר הותאם ככל האפשר לתקן הישראלי ת״י 5568 ולהנחיות WCAG 2.1 ברמה AA.</p>
     <p>מה נעשה באתר:</p>
     <ul>
       <li>אפשר לנווט בכל האתר בעזרת המקלדת, ויש סימון ברור לרכיב שנבחר.</li>
       <li>הטקסט מוצג בניגודיות גבוהה, בכיוון ימין לשמאל, ובגודל שאפשר להגדיל בדפדפן.</li>
-      <li>לתמונות יש טקסט חלופי.</li>
-      <li>מי שהגדיר במכשיר הפחתת תנועה יקבל את האתר בלי אנימציות. הקרוסלות נעצרות כשנוגעים בהן או כשמגיעים אליהן עם המקלדת.</li>
+      <li>לתמונות יש טקסט חלופי, ולצילומי ההמלצות יש תמלול של התגובה.</li>
+      <li>מי שהגדיר במכשיר הפחתת תנועה יקבל את האתר בלי אנימציות. לכל קרוסלה שמתחלפת לבד יש כפתור עצירה, והיא נעצרת גם כשנוגעים בה או כשמגיעים אליה עם המקלדת.</li>
       <li>האתר מותאם לטלפון, לטאבלט ולמחשב.</li>
     </ul>
-    <p>ייתכן שבחלק מצילומי המסך של ההודעות וההמלצות התוכן המלא לא מופיע כטקסט. אם נתקלתם בבעיה כזו או בכל קושי אחר, אשמח שתפנו אליי ואעזור.</p>
+    <p>ייתכן שבחלק מצילומי המסך של הציונים לא כל הפרטים מופיעים כטקסט. אם נתקלתם בבעיה כזו או בכל קושי אחר, אשמח שתפנו אליי ואעזור.</p>
     <p>אחראי נגישות: רועי צמח, <a href="https://wa.me/972558830308" target="_blank" rel="noopener">055-883-0308</a> (טלפון או וואטסאפ).</p>
-    <p>ההצהרה עודכנה בתאריך 22.11.2026.</p>
+    <p>ההצהרה עודכנה בתאריך 3.12.2026.</p>
   </div>
 </details>
 
-<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="תמונה מוגדלת"><button type="button" id="lbx" aria-label="סגירה">×</button><img id="lbimg" alt=""></div>
+<details class="legal" id="privacy">
+  <summary>פרטיות</summary>
+  <div>
+    <p>האתר עצמו לא אוסף פרטים, לא משתמש בעוגיות ולא טוען גופנים או סקריפטים מאתרים אחרים. כשאתם לוחצים על כפתור וואטסאפ, נפתחת שיחה איתי, ומה שתכתבו שם משמש רק כדי לחזור אליכם ולתאם שיעורים.</p>
+    <p>צילומי ההמלצות והציונים באתר אמיתיים. שמות משפחה, תמונות פרופיל ותאריכים טושטשו. מי שמופיע בצילום ורוצה שיוסר, מוזמן לכתוב לי ואסיר אותו.</p>
+  </div>
+</details>
+
+<div class="lb" id="lb" role="dialog" aria-modal="true" aria-label="תמונה מוגדלת" hidden><button type="button" id="lbx" aria-label="סגירה">×</button><img id="lbimg" alt=""></div>
 <a class="float" data-wa href="https://wa.me/972558830308" target="_blank" rel="noopener" aria-label="שליחת הודעה בוואטסאפ"><svg><use href="#chat"/></svg></a>
 <div class="sticky"><a class="btn btn-main" data-wa href="https://wa.me/972558830308" target="_blank" rel="noopener"><svg><use href="#chat"/></svg>לשיחת היכרות בוואטסאפ</a></div>
 
 <script>
 {
-  const url = 'https://wa.me/972558830308?text=' + encodeURIComponent('היי רועי, הגעתי מהאתר ואשמח לשמוע על שיעורי אנגלית. התלמיד/ה בכיתה: ');
-  document.querySelectorAll('[data-wa]').forEach(a => { a.href = url; });
+  const WA = 'https://wa.me/972558830308?text=';
+  const base = 'היי רועי, הגעתי מהאתר ואשמח לשמוע על שיעורי אנגלית. התלמיד/ה בכיתה: ';
+  document.querySelectorAll('[data-wa]').forEach(a => { a.href = WA + encodeURIComponent(a.dataset.msg || base); });
 
   document.querySelectorAll('.wall[data-more]').forEach(w => {
     const b = document.getElementById(w.dataset.more);
@@ -642,10 +665,20 @@ main,footer,.a11y{position:relative;z-index:1}
   });
 
   const lb = document.getElementById('lb'), lbimg = document.getElementById('lbimg');
-  const close = () => { lb.classList.remove('on'); lbimg.removeAttribute('src'); };
+  const behind = [...document.querySelectorAll('header, main, footer, .a11y, .legal, .float, .sticky')];
+  let opener = null;
+  const close = () => {
+    if (!lb.classList.contains('on')) return;
+    lb.classList.remove('on'); lb.hidden = true; lbimg.removeAttribute('src');
+    behind.forEach(el => { el.inert = false; }); document.body.style.overflow = '';
+    if (opener) opener.focus({ preventScroll: true });
+  };
   document.querySelectorAll('.shot').forEach(btn => btn.addEventListener('click', () => {
-    const im = btn.querySelector('img'); lbimg.src = im.src; lbimg.alt = im.alt;
-    lb.classList.add('on'); document.getElementById('lbx').focus();
+    const im = btn.querySelector('img'); opener = btn;
+    lbimg.src = im.dataset.full || im.src; lbimg.alt = im.alt;
+    lb.hidden = false; lb.classList.add('on');
+    behind.forEach(el => { el.inert = true; }); document.body.style.overflow = 'hidden';
+    document.getElementById('lbx').focus();
   }));
   lb.addEventListener('click', e => { if (e.target !== lbimg) close(); });
   document.addEventListener('keydown', e => { if (e.key === 'Escape') close(); });
@@ -653,22 +686,44 @@ main,footer,.a11y{position:relative;z-index:1}
   const quiz = document.getElementById('quiz');
   if (quiz) {
     const steps = [...quiz.querySelectorAll('.q-step')], dots = [...quiz.querySelectorAll('.q-steps i')], ans = {};
-    const show = i => { steps.forEach((st, j) => st.classList.toggle('on', j === i)); dots.forEach((d, j) => d.classList.toggle('on', j <= Math.min(i, 2))); };
+    const qcount = document.getElementById('qcount');
+    const next = {
+      'לשפר ציונים': 'נתחיל במבחן אבחון ונראה מאיפה מגיעים הפערים.',
+      'להגיע ל-5 יחידות': 'נבדוק מה חסר בדרך ל-5 יחידות.',
+      'להתכונן לבגרות שמתקרבת': 'נבנה תוכנית לפי מועד הבחינה והמודולים שנשארו.',
+      'לדבר אנגלית בביטחון': 'נעבוד על ביטחון בדיבור בכל שיעור.',
+      'ראיון באנגלית / מחנה קיץ בחו״ל': 'נתרגל את השאלות שבאמת שואלים בראיון.',
+      'לשמור על הרמה (דובר אנגלית / חזר מחו״ל)': 'נחזק כתיבה, איות ודקדוק ברמה של דוברי השפה.'
+    };
+    const show = i => {
+      steps.forEach((st, j) => st.classList.toggle('on', j === i));
+      dots.forEach((d, j) => d.classList.toggle('on', j <= Math.min(i, 2)));
+      qcount.hidden = i > 2; if (i <= 2) qcount.textContent = 'שאלה ' + (i + 1) + ' מתוך 3';
+    };
     steps.forEach((st, i) => st.querySelectorAll('.opts button').forEach(b => b.addEventListener('click', () => {
       ans[st.dataset.k] = b.textContent.trim();
       if (i < 2) { show(i + 1); steps[i + 1].querySelector('button').focus({ preventScroll: true }); return; }
-      document.getElementById('qsum').innerHTML = 'כיתה: <b>' + ans.grade + '</b>. המטרה: <b>' + ans.goal + '</b>. מסלול: <b>' + ans.size + '</b>.<br>שלחו לי את ההודעה, ואחזור אליכם עם הצעה לתוכנית.';
+      const extra = ans.size === 'קבוצה קטנה' ? ' אעדכן אתכם כשתיפתח קבוצה בכיתה וברמה שלכם.' : '';
+      document.getElementById('qsum').innerHTML = 'כיתה: <b>' + ans.grade + '</b>. המטרה: <b>' + ans.goal + '</b>. מסלול: <b>' + ans.size + '</b>.'
+        + '<span class="q-next">' + (next[ans.goal] || '') + extra + ' שלחו לי את ההודעה, ואחזור אליכם.</span>';
       const msg = 'היי רועי, הגעתי מהאתר.\nכיתה: ' + ans.grade + '\nמה חשוב לנו: ' + ans.goal + '\nמסלול: ' + ans.size + '\nאשמח לשמוע פרטים.';
       document.getElementById('qsend').href = 'https://wa.me/972558830308?text=' + encodeURIComponent(msg);
       show(3); document.getElementById('qsend').focus({ preventScroll: true });
     })));
-    document.getElementById('qreset').addEventListener('click', () => show(0));
+    document.getElementById('qreset').addEventListener('click', () => { show(0); steps[0].querySelector('button').focus({ preventScroll: true }); });
   }
 
   const wl = document.getElementById('waitlist');
   if (wl) wl.href = 'https://wa.me/972558830308?text=' + encodeURIComponent('היי רועי, אשמח להצטרף לרשימה לקבוצה קטנה.\nכיתה: \nמספר יחידות או הקבצה: ');
   const al = document.getElementById('a11ylink');
   if (al) al.addEventListener('click', () => { document.getElementById('accessibility').open = true; });
+  const pl = document.getElementById('privlink');
+  if (pl) pl.addEventListener('click', () => { document.getElementById('privacy').open = true; });
+
+  const sticky = document.querySelector('.sticky'), heroCta = document.querySelector('.hero .ctas');
+  if (sticky && heroCta && 'IntersectionObserver' in window) {
+    new IntersectionObserver(es => { sticky.classList.toggle('show', !es[0].isIntersecting && es[0].boundingClientRect.top < 0); }).observe(heroCta);
+  } else if (sticky) sticky.classList.add('show');
 
   const still = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
   document.querySelectorAll('.car').forEach(car => {
@@ -690,17 +745,22 @@ main,footer,.a11y{position:relative;z-index:1}
     t.addEventListener('scroll', upd, { passive: true });
     t.addEventListener('keydown', e => { if (e.key === 'ArrowLeft') { e.preventDefault(); go(rtl ? 1 : -1); } if (e.key === 'ArrowRight') { e.preventDefault(); go(rtl ? -1 : 1); } });
     upd(); new ResizeObserver(upd).observe(t);
-    let paused = false, seen = false, until = 0;
+    let paused = false, seen = false, until = 0, stopped = false;
     const hold = () => { until = Date.now() + 9000; };
-    const ms = +car.dataset.auto;
+    const ms = +car.dataset.auto, pp = car.querySelector('.pp');
+    if (pp && still) pp.hidden = true;
+    if (pp) pp.addEventListener('click', () => {
+      stopped = !stopped; pp.setAttribute('aria-pressed', stopped);
+      pp.setAttribute('aria-label', stopped ? 'הפעלת ההחלפה האוטומטית' : 'עצירת ההחלפה האוטומטית');
+    });
     if (ms && !still) {
       car.addEventListener('pointerenter', () => paused = true);
       car.addEventListener('pointerleave', () => paused = false);
-      car.addEventListener('focusin', () => paused = true);
+      car.addEventListener('focusin', e => { if (e.target !== pp) paused = true; });
       car.addEventListener('focusout', () => paused = false);
       t.addEventListener('touchstart', hold, { passive: true });
       new IntersectionObserver(es => { seen = es[0].isIntersecting; }, { threshold: .4 }).observe(car);
-      setInterval(() => { if (seen && !paused && Date.now() > until && !document.hidden && !lb.classList.contains('on')) go(1); }, ms);
+      setInterval(() => { if (seen && !paused && !stopped && Date.now() > until && !document.hidden && !lb.classList.contains('on')) go(1); }, ms);
     }
   });
 
