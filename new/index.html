@@ -95,6 +95,8 @@ nav a:hover{background:var(--pale)}
 .back a{display:flex;justify-content:space-between;gap:6px;padding:1.2cqw 0;color:var(--paperink);text-decoration:none;font:600 max(13px,2.6cqw)/1.25 Assistant,sans-serif}
 .back a::after{content:counter(c);font:700 max(14px,3.2cqw)/1 Caveat,cursive;color:var(--blue)}
 .back a:hover{color:var(--blue)}
+.back a{position:relative}.back a::before{content:"";position:absolute;inset:-10px 0}
+footer a,.meet a:not(.btn),.a11y a{display:inline-block;padding:12px 4px}
 .open .spread{transform:translateX(0)}.open .cover{transform:rotateY(180deg)}
 
 /* reviews */
@@ -288,7 +290,7 @@ main,footer,.a11y{position:relative;z-index:1}
 .fbslide .shot{margin:0}
 .gslide{width:min(360px,80vw)}
 .gslide .shot{margin:0;max-height:360px;display:grid;place-items:center;background:#fff}
-.gslide .shot img{width:auto;max-width:100%;max-height:358px;object-fit:contain}
+.gslide .shot img{width:100%;height:auto;max-height:358px;object-fit:contain}
 .gslide figcaption{margin:0 0 10px;font:400 19px/1.2 "Secular One",sans-serif;color:var(--red);min-height:46px;display:flex;align-items:flex-end;gap:8px}
 .gslide figcaption b{font-weight:400;font-size:34px;line-height:1}
 #grades .track{align-items:flex-start}
@@ -709,12 +711,13 @@ main,footer,.a11y{position:relative;z-index:1}
       ans[st.dataset.k] = b.textContent.trim();
       if (i < 2) { show(i + 1); steps[i + 1].querySelector('button').focus({ preventScroll: true }); return; }
       const extra = ans.size === 'קבוצה קטנה' ? ' אעדכן אתכם כשתיפתח קבוצה בכיתה וברמה שלכם.' : '';
-      document.getElementById('qsum').innerHTML = 'כיתה: <b>' + ans.grade + '</b>. המטרה: <b>' + ans.goal + '</b>. מסלול: <b>' + ans.size + '</b>.'
+      const sumHtml = 'כיתה: <b>' + ans.grade + '</b>. המטרה: <b>' + ans.goal + '</b>. מסלול: <b>' + ans.size + '</b>.'
         + '<span class="q-next">' + (next[ans.goal] || '') + extra + ' שלחו לי את ההודעה, ואחזור אליכם.</span>';
       const msg = 'היי רועי, הגעתי מהאתר.\nכיתה: ' + ans.grade + '\nמספר יחידות / הקבצה: \nמה חשוב לנו: ' + ans.goal + '\nמסלול: ' + ans.size
         + (ans.size === 'קבוצה קטנה' ? '\nאשמח להצטרף לרשימה לקבוצה כשתיפתח.' : '') + '\nאשמח לשמוע פרטים.';
       document.getElementById('qsend').href = 'https://wa.me/972558830308?text=' + encodeURIComponent(msg);
       show(3); document.getElementById('qsend').focus({ preventScroll: true });
+      requestAnimationFrame(() => { document.getElementById('qsum').innerHTML = sumHtml; });
     })));
     document.getElementById('qreset').addEventListener('click', () => { show(0); steps[0].querySelector('button').focus({ preventScroll: true }); });
   }
